@@ -3616,3 +3616,23 @@ No trades. Week 21: 0/3 used. No ClickUp (no trade). No-trade streak 6.
 | TGT | 55 | $168.678 | $172.10 | -0.07% | +$188.16 (+2.03%) | $159.057 (10% trail, GTC 7d9b79c5, HWM $176.73) |
 
 **Notes:** Streak reset — trade(s) placed today (HUM 22 @ $405.83, KeyBanc upgrade; was 7 no-trade days). Week 21: 1/3 new trades. Half-day session; DGX -2.94% drove the day loss, RTX +0.97% partial offset, TGT flat on Black Friday read. Day P&L vs Nov 26 logged EOD $96,280.26 (= Alpaca last_equity; no drift). Phase P&L -$3,918.21 (-3.92%) vs $100,000 start. 4 positions, 38.22% deployed / 61.78% cash — **below 75-85% band**; 2 open slots. Sector: HC 18.67% (DGX 9.39% + HUM 9.28%), A&D 9.69% (RTX), Staples 9.85% (TGT); Utilities blocked. All <+15% → no trail tightening (DGX +6.16% closest). No position at -7% cut. HUM trail ratcheted (HWM $405.165→$407.60, stop $364.65→$366.84). Stop cushions: DGX ~6.3% (tightest), RTX ~6.6%, TGT ~7.6%, HUM ~9.5%. 4 GTC stops resting. L-046: pre-market 2c00f09 (13:11), market-open 0ae56c8 (15:02), midday 0513e4e (16:09) on origin/main ✓ → no alert. Next: Nov 30 Monday; RBRK (Nov 30 AMC) gate Dec 1.
+
+### Nov 30 — Market-Open (Day 105, Monday)
+
+**Operational Rule check:** Nov 27 has Market-Open + Midday + EOD ✓ (0ae56c8, 0513e4e, 8ac67a0). Nov 30 pre-market 9ddd5fc ✓. Routine fired 13:19 UTC (sched 13:15) — pre-open; waited to 15:01 UTC (open + 30 min) for chase/bars check.
+
+**Account (13:19 UTC):** Equity $96,229.13 | last_equity $96,283.74 | Cash $59,361.56 (61.7%). 4 positions (DGX 35 +6.16%; HUM 22 +0.41%; RTX 47 +2.66%; TGT 55 +2.95%). 4 GTC trails status new. Daytrade count not returned; no day trades. Week 22: 0/3 used. 4/6.
+
+**Lessons compliance:** L-049 no Utilities names ✓; L-047/L-052 triggers inactive (HMM Mixed, VIX <25) — theme counts logged anyway: RIO diversified mining 0 held → 1, GS capital markets 0 held → 1 ✓; L-050 no fade-skipped names in window ✓; L-051 throttle inactive → no [throttle] skips ✓; L-045 per-name pass/fail below ✓. Throttle re-check: VIX 23.65 pre-mkt / Perplexity 23.81 (= prior close, flagged suspect, not live-verified) — both <25; SPY first 30 min open $731.75 / hi $733.42 / lo $730.61 / 15:00 $731.245 vs Nov 27 close $728.86 → entire window above anyway ✓. Throttle off → up to 2 entries.
+
+**Buy gate (15:01 UTC):**
+- **RIO — PASS → BOUGHT.** Catalyst ✓: UBS Neutral→Buy dated Nov 30 (today; CNBC premarket movers + Investing.com/MarketScreener). Chase: base Nov 27 close $76.55; 30-min (IEX 1-min, 20 bars, ADV thin) open $77.165 / hi $77.27 / lo $76.87 / last $77.07 = +0.68% (<15% ✓; ≤$80 cap ✓). Positions 5/6 ✓; Week 22 1/3 ✓; size $8,789 = 9.1% eq ≤20% ✓; ≤ cash ✓; PDT ok (equity >$25k, no day trades) ✓; stock (ADR) ✓. Post-fill Materials count 1, 9.1% eq (<40%); mining theme 9.1% (<25%). Ex-div: next Mar 8 2027 — none this week. Analyst: UBS upgrade today (PT cut £73→£70). Risk: China/iron ore; valuation-only upgrade.
+- **GS — PASS → BOUGHT.** Catalyst ✓: UBS Neutral→Buy PT $1,010 dated Nov 30 (today; CNBC + Investing.com/TipRanks). Chase: base Nov 27 close $813.10; 30-min open $827.79 / hi $835.10 / lo $824.03 / last $832.56 = +2.39% (<15% ✓; ≤$845 cap ✓). Positions 6/6 ✓; Week 22 2/3 ✓; size $9,168 = 9.5% eq ≤20% ✓; ≤ cash ✓; PDT ok ✓; stock ✓. Post-fill Financials count 1, 9.5% eq (<40%); capital-markets theme 9.5% (<25%). **Ex-div Dec 2 (same week)** — noted, not blocking. Analyst: UBS upgrade today. Risk: XLF mid-pack momentum; upgrade-only.
+- **RBRK** (AMC today) → Dec 1 hard-check (now slot-blocked at 6/6 → HOLD row if it clears). **VLGEA/DD/NUE** watch only.
+
+| Date | Ticker | Side | Shares | Entry | Stop | Thesis | Target | R:R |
+|------|--------|------|--------|-------|------|--------|--------|-----|
+| 2026-11-30 | RIO | BUY | 114 | $77.0951 (fill, order 294ca30f, ~15:01 UTC) | $69.39 (10% trail, GTC df290163, HWM $77.10); -7% cut $71.70 | UBS Neutral→Buy (Nov 30) after ~30% slide; Materials #1 5-sess (XLB +5.53%) | +15% ~$88.66 | ~2.1:1 (vs -7% cut) |
+| 2026-11-30 | GS | BUY | 11 | $833.45 (fill, order b60975e2, ~15:01 UTC; 2 partials) | $749.781 (10% trail, GTC 263e2db5, HWM $833.09); -7% cut $775.11 | UBS Neutral→Buy PT $1,010 (Nov 30); Financials XLF +2.86% 5-sess; ex-div Dec 2 | +15% ~$958.47 | ~2.1:1 (vs -7% cut) |
+
+**Post-actions:** Verified `orders` (6 GTC trails status new: GS 263e2db5 $749.781; RIO df290163 $69.39; HUM a28fe058 $369.891 (ratcheted, HWM $410.99); TGT 7d9b79c5 $159.057; DGX 30c44a67 $241.533; RTX 313ded6c $185.0535) + `positions` (DGX 35, GS 11, HUM 22, RIO 114, RTX 47, TGT 55). Account post: Equity $96,229.34 | Cash $41,404.77 (43.0%) | **~57.0% deployed — below 75-85% band**; 6/6, 0 open slots. Week 22: 2/3 used. No-trade streak 0. ClickUp sent (RIO + GS buys).
