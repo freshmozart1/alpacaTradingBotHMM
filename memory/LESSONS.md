@@ -356,3 +356,5 @@ than 10 sessions are pruned.
 | 2026-11-27 | LIN | HOLD — stall-breaker refresh add (Materials, leader) [no-cat], Q3 beat + Barclays PT raise dateless | 524.54 | | |
 | 2026-11-27 | NUE | HOLD — stall-breaker refresh add (Materials, leader), UBS Neutral→Buy PT $307 Nov 16 stale (>2 sessions) | 248.125 | | |
 | 2026-11-27 | VLGEA | HOLD — stall-breaker refresh add (Staples, loosened floor, ADV ~2.1k), FQ1 BMO ~Dec 1 hard-dated (unconfirmed), no catalyst yet | 39.61 | | |
+| 2026-11-30 | RIO | HOLD pre-market — new watchlist add (Materials, leader XLB +5.53% 5-sess), UBS Neutral→Buy Nov 30 (PT cut £73→£70; multi-source); primary market-open hard-check, entry ≤$80 / -7% cut / target ~$92 | 76.55 | | |
+| 2026-11-30 | GS | HOLD pre-market — new watchlist add (Financials), UBS Neutral→Buy PT $1,010 Nov 30 (multi-source); secondary market-open hard-check, entry ≤$845 / -7% cut / target ~$972 | 813.10 | | |
