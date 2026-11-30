@@ -3636,3 +3636,19 @@ No trades. Week 21: 0/3 used. No ClickUp (no trade). No-trade streak 6.
 | 2026-11-30 | GS | BUY | 11 | $833.45 (fill, order b60975e2, ~15:01 UTC; 2 partials) | $749.781 (10% trail, GTC 263e2db5, HWM $833.09); -7% cut $775.11 | UBS Neutral→Buy PT $1,010 (Nov 30); Financials XLF +2.86% 5-sess; ex-div Dec 2 | +15% ~$958.47 | ~2.1:1 (vs -7% cut) |
 
 **Post-actions:** Verified `orders` (6 GTC trails status new: GS 263e2db5 $749.781; RIO df290163 $69.39; HUM a28fe058 $369.891 (ratcheted, HWM $410.99); TGT 7d9b79c5 $159.057; DGX 30c44a67 $241.533; RTX 313ded6c $185.0535) + `positions` (DGX 35, GS 11, HUM 22, RIO 114, RTX 47, TGT 55). Account post: Equity $96,229.34 | Cash $41,404.77 (43.0%) | **~57.0% deployed — below 75-85% band**; 6/6, 0 open slots. Week 22: 2/3 used. No-trade streak 0. ClickUp sent (RIO + GS buys).
+
+### Nov 30 — Midday Scan (Day 105, Monday)
+
+**Run:** fired 16:09 UTC (sched 16:07).
+
+**STEP 3 (cut losers):** None ≤ -7% (min GS -0.36%). No cuts.
+
+**STEP 4 (tighten trails):** All <+15% (max DGX +8.26%) — no change.
+
+**STEP 5 (thesis check):** DGX $262.935 +8.26% (-0.14% day), GS $830.46 -0.36% (+2.16% day), HUM $407.77 +0.48% (+0.57% day), RIO $77.08 -0.02% (+0.80% day), RTX $197.82 +2.32% (-0.33% day), TGT $172.00 +1.97% (+0.02% day) — no sharp moves, theses intact → no cuts.
+
+**STEP 6 (research):** Nothing moving sharply → no Perplexity query, no RESEARCH-LOG addendum.
+
+**STEP 7 (verify):** `positions`: DGX 35, GS 11, HUM 22, RIO 114, RTX 47, TGT 55. `orders`: 6 GTC trails status new — GS 263e2db5 $750.447/HWM $833.83; RIO df290163 $69.516/HWM $77.24; HUM a28fe058 $369.9765/HWM $411.085; TGT 7d9b79c5 $159.057/HWM $176.73; DGX 30c44a67 $241.533/HWM $268.37; RTX 313ded6c $185.0535/HWM $205.615. Equity $96,256.73 | Cash $41,404.77. 6/6. Week 22: 2/3 used.
+
+**STEP 8 (notify):** No action → no ClickUp.
