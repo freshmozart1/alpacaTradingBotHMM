@@ -6065,3 +6065,70 @@ Week 22: 0/3 used. 4/6 (2 slots). ~38.3% deployed. Throttle off → up to 2 entr
 
 ### Decision
 **HOLD pre-market.** RIO flagged primary, GS secondary for market-open hard-check (max 2 entries; re-confirm VIX <25). No ClickUp (nothing urgent).
+
+## 2026-12-01 — Pre-market Research
+
+On-time run (fired 13:07 UTC). Data 13:08-13:30 UTC. Regular session.
+
+### Account
+- Equity: $96,610.83 | last_equity $96,402.45 | Cash: $41,404.76 (42.86%) | Buying power: $320,196.04 (margin, effective) | `balance_asof` 2026-11-30 ✓.
+- Position MV: $55,206.07 (DGX 35, GS 11, HUM 22, RIO 114, RTX 47, TGT 55) — **57.14% deployed (below 75-85% band)**. 6 GTC trailing stops (10%), status new: GS 263e2db5 $750.447/HWM $833.83; RIO df290163 $69.795/HWM $77.55; HUM a28fe058 $372.987/HWM $414.43; TGT 7d9b79c5 $159.057/HWM $176.73; DGX 30c44a67 $241.533/HWM $268.37; RTX 313ded6c $185.0535/HWM $205.615. Expiries Jan 15-Feb 26 2027 — none within 5 sessions.
+- Daytrade count: not returned; no day trades. Day 106, Tuesday, **Week 22: 2/3 used**. **6/6, 0 open slots.** No-trade streak 0 (RIO/GS Nov 30).
+- Market regime (HMM, SPY 2y daily): **Bull, confidence 70.5%**, 4 days in regime, 499 obs (from Mixed 64.1%). Advisory only.
+- Held (Alpaca marks): DGX $263.00 +8.29% (8.2% to stop); RTX $199.36 +3.11% (7.2% to stop, tightest); TGT $170.18 +0.89% (6.5% to stop — **tightest cushion**; -7% cut $156.87); HUM $412.92 +1.75% (9.7%); GS $842.41 +1.08% (10.9%); RIO $78.25 +1.50% (10.8%). None at -7%. No tighten triggers (<+15%).
+- Exposure: HC 18.93% (DGX 9.53% + HUM 9.40%); A&D 9.70% (RTX); Staples 9.69% (TGT); Financials 9.59% (GS); Materials 9.23% (RIO).
+
+### Market Context
+- Perplexity: 17 queries; 16 initially 429 (parallel burst) → re-run sequentially, all exit 0. No WebSearch fallback.
+- WTI/Brent: **WTI $83.08 (+0.83%), Brent $91.13 (+0.76%)**. Not a repeat of logged $83.66/$96.16. Hormuz tanker-attack headlines supporting crude.
+- S&P futures: **7,399.50 +0.54%** (07:12 ET). SPY pre-mkt mid **$736.315 (+0.57% vs Nov 30 close $732.13)** — consistent.
+- VIX: **20.65 (-5.97%) vs prior close 21.96** (12:49 UTC). Not a repeat of logged 23.65. **<25 → throttle off.**
+- Today: ISM Mfg PMI + JOLTS 10:00 ET; UBS Global Tech/AI conf (NVDA/AMD/MU/MSFT); NVDA open-weight models (+), Huang House interview (headline risk); HOOD weekend trading; BE +9% (SpaceX report); GSK BofA downgrade. AMC: **MRVL**, MDB, OKTA, NTAP, CRDO. Next: jobs Dec 4, FOMC Dec 9, CPI Dec 10, PPI Dec 15.
+- Earnings BMO: CPRT, CTRN, NIO, VSTS (none relevant).
+- Sector momentum: Perplexity YTD (Nov 30: Energy +36.2%, HC +18.7%, Industrials +9.7%, Tech +9.5%; Comm Svcs -7.7%) conflicts with XLC 5-sess lead → `bars` operative. 5-sess Nov 23→30: **XLC +5.45%, XLE +3.94%, XLB +3.89%**, XLY +2.77%, XLI +2.75%, XLF +2.16%, XLV +2.11%, XLRE +1.78%, XLP +0.87%, XLU +0.57% (blocked, L-049), XLK -0.42%; SPY +1.32%. Leaders: Comm Svcs, Energy, Materials.
+- Held tickers:
+  - **DGX**: CFO fireside at Evercore HC conf **today 14:10 ET**; ATH ~$263 (+51% YTD) → profit-taking risk; 2027 Medicare lab-fee cut overhang. Intact.
+  - **GS**: UBS Neutral→Buy PT $1,010 (Nov 30, entry catalyst); **ex-div $5.00 Dec 2** (expect ~$5 mechanical drop; trail not affected below stop). Intact.
+  - **HUM**: Gold Card program national launch Dec 1 (prior-auth removal, ~50k providers); Dec 10 investor update; ex-div $0.885 Dec 24. MA regulatory overhang. Intact.
+  - **RIO**: UBS upgrade follow-through — London +2.4-2.8% (~5,920-5,964p); 2027 guidance Dec 14. Intact.
+  - **RTX**: Jefferies Buy PT $250 reiterated (dateless → excluded as catalyst); Navy sub-launched nuclear cruise missile selection; P&W F135 sustainment ~$2.53B (dates unconfirmed). Intact.
+  - **TGT**: Black Friday online +11.1% y/y (industry); dividend paid Dec 1; Q3 included ~$300M tariff refunds. Intact; cushion 6.5% tightest.
+
+### Stall-Breaker
+Not armed (streak 0 < 3). No forced refresh.
+
+### Lessons Check
+- L-052 (top-sector name while Bear/High-Vol or VIX≥25) — trigger inactive (HMM Bull 70.5%, VIX 20.65). Logged anyway: top 5-sess sector XLC +5.45% (no held/watch name; book full). Complied.
+- L-051 ([throttle] tag) — throttle inactive → no [throttle] skips. Complied.
+- L-050 (no day-1 fade drops inside 2-session window) — **RBRK** (Nov 30 AMC print, post-earnings selloff) kept on watchlist through Dec 2; market-open logs criterion (b) pass/fail. Complied.
+- L-049 (Utilities blocked to Dec 4) — no Utilities names. Complied.
+- L-048 (skips vs SPY) — skip check logs SPY reference. Complied.
+- L-047 (1 per theme while Bear/High-Vol/VIX≥25) — trigger inactive; theme count logged for RIO add idea: diversified mining 1 held → still 1 name (add, not 2nd position). Complied.
+- Gate rule (Bear/High-Vol/VIX≥25 throttle) — **NOT triggered** (HMM Bull, VIX 20.65). Market-open re-confirms VIX <25.
+- Deployment <50% pipeline rule — not triggered (57.14%). Deployment <75% rule → fully-specified add idea below ✓.
+- Operational: `git log origin/main` Nov 30 — pre-market 9ddd5fc (13:12), market-open f262179 (15:02), midday 74f992e (16:10), EOD a904e66 (20:15) ✓ → no alert. GTC expiries none within 5 sessions ✓.
+
+### Yesterday's Skip Check
+Nov 30 bars close vs Ref (IEX quotes stale Nov 30 21:00, wide; SPY Nov 25→30 +2.15%): RBRK +8.27% (pre-print; AMC selloff pending), NUE +4.36%, DD +0.64%, VLGEA -3.23% — RBRK/NUE skips look wrong so far (RBRK likely reverses today); DD right (≈flat vs SPY); VLGEA right. RIO/GS entered.
+
+### Watchlist Changes
+- DROP: **VLGEA** (earnings date unconfirmed Dec 1-8, ADV ~2k, -3.23% vs Ref; no catalyst). Row stays open for scoring.
+- KEEP: **RBRK** (L-050, window through Dec 2), **DD** (Goldman conf Dec 3 hard-dated), **NUE** (no dated catalyst; watch only — drop next session absent one).
+- ADD: none (book full 6/6; slot-blocked).
+
+### Trade Ideas
+Week 22: 2/3 used. 6/6 (0 slots). 57.14% deployed. Only path to band = adds to held names (≤20% each).
+1. **RIO add** (Materials, #3 5-sess XLB +3.89%; UBS Neutral→Buy **Nov 30** — 1 session old, two-source logged Nov 30 + London follow-through today; bars: Nov 30 close $77.29 > pre-catalyst Nov 27 close $76.55 ✓; chase: catalyst Nov 30, base Nov 27 $76.55, realized **+0.97%** (Nov 30 close) / ~+2.2% (mark $78.25) <15%) — **fully-specified market-open hard-check:** entry ≤$80 limit; ~110 sh (~$8,800, post-fill RIO ~18.3% eq ≤20%); post-fill Materials count 1, ~18.3% eq (<40%); mining theme ~18.3% (<25%); would use Week 22 3/3. Stop: cancel + re-place a single 10% GTC trail on 224 sh (stop never below current $69.795); -7% cut on blended cost; target +15% from add fill (~$92). Ex-div: none this week. Risk: valuation-only upgrade (UBS cut 2027 EPS -17%); China/iron ore; burns last weekly slot. **Optional — patience default.**
+2. **GS add** — no: ex-div Dec 2, already ~+3.6% vs base, Financials not a 5-sess leader (XLF +2.16%).
+3. **RBRK** — slot-blocked (6/6) AND catalyst negative (Q4 guide below Q3; post-earnings selloff) → no entry; L-050 check at open. **DD** (Dec 3 conf) / **NUE** — watch only, no catalyst.
+- No new scoreboard rows (no new watchlist names; RIO/RBRK rows already on board).
+
+### Risk Factors
+- TGT cushion 6.5% (tightest) — tariff-refund-flattered Q3; RTX 7.2%.
+- DGX at ATH into Evercore fireside today — profit-taking / Medicare fee headline risk.
+- GS ex-div Dec 2 ($5 ≈ 0.6% mechanical drop).
+- Oil firm (Hormuz tanker attacks); ISM/JOLTS 10:00 ET; NVDA/Huang headlines; MRVL AMC (AI-semis sentiment).
+- Book full at 57% deployed — under-deployment persists without adds.
+
+### Decision
+**HOLD pre-market.** RIO add flagged as optional market-open hard-check (≤$80, keep last weekly slot unless it clears cleanly). No ClickUp (nothing urgent).
