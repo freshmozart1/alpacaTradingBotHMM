@@ -3666,3 +3666,29 @@ No trades. Week 21: 0/3 used. No ClickUp (no trade). No-trade streak 6.
 | TGT | 55 | $168.678 | $172.14 | +0.10% | +$190.41 (+2.05%) | $159.057 (10% trail, GTC 7d9b79c5, HWM $176.73) |
 
 **Notes:** Streak reset — trade(s) placed today (RIO 114 @ $77.0951 + GS 11 @ $833.45, both UBS Neutral→Buy upgrades). Week 22: 2/3 new trades. Broad mild up day; HUM +1.16%, RIO +1.26%, GS +1.97% vs Friday close (GS bought +2.5% above base, sits -0.54%). Day P&L vs Nov 27 logged EOD $96,081.79 (Alpaca last_equity $96,283.74; $201.95 drift — logged value used; marks 20:14 UTC, pre-close). Phase P&L -$3,635.15 (-3.64%) vs $100,000 start. 6 positions, 57.03% deployed / 42.97% cash — **below 75-85% band**; 6/6, 0 open slots. Sector: HC 18.89% (DGX 9.53% + HUM 9.36%), A&D 9.69% (RTX), Staples 9.82% (TGT), Financials 9.46% (GS), Materials 9.16% (RIO); Utilities blocked. All <+15% → no trail tightening (DGX +8.05% closest). No position at -7% cut. Trails ratcheted: GS (HWM $833.09→$833.83), RIO (HWM $77.10→$77.4795, stop $69.39→$69.7316), HUM (HWM $410.99→$411.085). Stop cushions: RTX ~6.9% (tightest), TGT ~7.6%, DGX ~8.0%, GS ~9.5%, HUM ~9.8%, RIO ~9.9%. 6 GTC stops resting. GS ex-div Dec 2. L-046: pre-market 9ddd5fc (13:12), market-open f262179 (15:02), midday 74f992e (16:10) on origin/main ✓ → no alert. Next: RBRK (AMC tonight) Dec 1 gate — slot-blocked at 6/6.
+
+### Dec 1 — Market-Open (Day 106, Tuesday) — BACKFILLED BY MIDDAY
+
+**⚠ Market-open run placed a trade but never committed/pushed its log** (no Dec 1 market-open commit/PR on origin/main as of 16:10 UTC; last = pre-market 915e2a7 #382). Row reconstructed from live Alpaca state (`orders closed` + `positions` + `orders`), not from the run's own reasoning.
+
+| Date | Ticker | Side | Shares | Entry | Stop | Thesis | Target | R:R |
+|------|--------|------|--------|-------|------|--------|--------|-----|
+| 2026-12-01 | RIO | BUY (add) | 110 | $77.8813 (fill, market order d3b73290, 15:01:23 UTC) | $70.11 (10% trail, GTC 6588c09a on 110 sh, HWM $77.90); existing df290163 on 114 sh retained | Pre-market Trade Idea #1: UBS Neutral→Buy (Nov 30) follow-through; Materials #3 5-sess; ≤$80 cap ✓ | +15% on blended ~$89.10 | ~2.1:1 (vs -7% cut) |
+
+**Post-state (verified 16:10 UTC):** RIO 224 sh, avg $77.4812, ~18.0% eq (≤20% ✓). Stops on RIO split across 2 GTC trails (114 + 110 = 224 ✓ full coverage) instead of planned single 224-sh trail. **Week 22: 3/3 used** — no more new trades this week.
+
+### Dec 1 — Midday Scan (Day 106, Tuesday)
+
+**Run:** fired 16:09 UTC (sched 16:07).
+
+**STEP 3 (cut losers):** None ≤ -7% (min RIO +0.24%). No cuts.
+
+**STEP 4 (tighten trails):** All <+15% (max DGX +9.18%) — no change.
+
+**STEP 5 (thesis check):** DGX $265.17 +9.18% (+0.83% day; Evercore fireside 14:10 ET pending), GS $843.31 +1.18% (+1.54% day; ex-div Dec 2), HUM $411.07 +1.29% (-0.49% day), RIO $77.67 +0.24% (+0.49% day; add lot -0.27%), RTX $199.75 +3.32% (+0.37% day), TGT $171.295 +1.55% (+0.18% day) — no sharp moves, theses intact → no cuts.
+
+**STEP 6 (research):** Nothing moving sharply → no Perplexity query, no RESEARCH-LOG addendum.
+
+**STEP 7 (verify):** `positions`: DGX 35, GS 11, HUM 22, RIO 224, RTX 47, TGT 55. `orders`: 7 GTC trails status new — GS 263e2db5 $760.77/HWM $845.30; RIO df290163 (114) $70.272/HWM $78.08; RIO 6588c09a (110) $70.11/HWM $77.90; HUM a28fe058 $377.352/HWM $419.28; TGT 7d9b79c5 $159.057/HWM $176.73; DGX 30c44a67 $241.533/HWM $268.37; RTX 313ded6c $185.0535/HWM $205.615. Equity $96,653.80 | Cash $32,837.82 (34.0%) | ~66.0% deployed (below 75-85% band). 6/6. Week 22: 3/3 used. Stop cushions: TGT ~7.1% (tightest), RTX ~7.4%, HUM ~8.2%, DGX ~8.9%, RIO ~9.5%, GS ~9.8%.
+
+**STEP 8 (notify):** No midday action. Operational alert sent (Operational Rule ex-L-046): market-open trade unlogged/uncommitted — backfilled above.
