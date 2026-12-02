@@ -3706,3 +3706,15 @@ No trades. Week 21: 0/3 used. No ClickUp (no trade). No-trade streak 6.
 | TGT | 55 | $168.678 | $171.015 | +0.02% | +$128.54 (+1.39%) | $159.057 (10% trail, GTC 7d9b79c5, HWM $176.73) |
 
 **Notes:** Streak reset — trade(s) placed today (RIO add 110 @ $77.8813, market-open; backfilled by midday). Week 22: 3/3 new trades — cap hit, no new entries rest of week. Mild up day led by GS +2.29% (ex-div Dec 2) and RIO +0.83%; HUM -0.45% only red. Day P&L vs Nov 30 logged EOD $96,364.85 (Alpaca last_equity $96,402.45; $37.60 drift — logged value used; marks 20:14 UTC, pre-close). Phase P&L -$3,261.42 (-3.26%) vs $100,000 start. 6 positions, 66.06% deployed / 33.94% cash — **below 75-85% band**; 6/6, 0 open slots. Sector: HC 18.90% (DGX 9.55% + HUM 9.35%), Materials 18.04% (RIO, ≤20% ✓), A&D 9.73% (RTX), Staples 9.72% (TGT), Financials 9.66% (GS); Utilities blocked. All <+15% → no trail tightening (DGX +8.67% closest). No position at -7% cut. Trails ratcheted: GS (HWM $845.30→$851.97, stop $760.77→$766.773), RIO 6588c09a (HWM $77.90→$78.075, stop $70.11→$70.2675). Stop cushions: TGT ~7.0% (tightest), RTX ~7.6%, HUM ~8.2%, DGX ~8.5%, GS ~9.7%, RIO ~9.8%. 7 GTC stops resting (RIO split 114+110). L-046: pre-market 915e2a7 (13:10), midday 9c1a1df (16:11) on origin/main ✓; **market-open commit missing** (trade backfilled by midday; operational alert already sent by midday → no duplicate). Next: Dec 2 GS ex-div; RBRK slot-blocked; week cap 3/3.
+
+### Dec 2 — Market-Open (Day 107, Wednesday)
+
+**Operational Rule check:** Dec 1 midday 9c1a1df + EOD db1a463 ✓ (market-open missing — alerted Dec 1 midday, no duplicate). Dec 2 pre-market cd9f53d ✓. Routine fired 13:16 UTC — pre-open.
+
+**Account (13:16 UTC):** Equity $96,878.44 | Cash $32,837.81 (33.9%). 6 positions (DGX 35 +8.64%; GS 11 +1.49%; HUM 22 +1.77%; RIO 224 +1.63%; RTX 47 +4.12%; TGT 55 +0.42%). 7 GTC trails status new (GS $766.773; RIO 114 $70.272 + 110 $70.2675; HUM $377.352; TGT $159.057; DGX $241.533; RTX $185.0535). Daytrade count not returned; no day trades. **Week 22: 3/3 used — cap hit.** 6/6. ~66.1% deployed.
+
+**Lessons compliance:** L-052/L-051/L-047/throttle inactive (HMM Bull 82.3%, VIX 19.30) ✓; L-049 no Utilities names ✓; L-048 n/a (no new skips) ✓; L-050 **RBRK** criterion (b): Dec 1 close $100.83 vs pre-catalyst Nov 30 close $116.87 → **FAIL** (-13.72%); window ends today → drop Dec 3 if still failing.
+
+**Buy gate:** No planned trades (pre-market: none executable). RBRK/DD would also gate-fail on weekly cap 3/3 + 6/6 slots; both have open scoreboard rows → no new rows.
+
+No trades. Week 22: 3/3 used. No ClickUp (no trade).
