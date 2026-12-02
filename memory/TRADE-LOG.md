@@ -3718,3 +3718,19 @@ No trades. Week 21: 0/3 used. No ClickUp (no trade). No-trade streak 6.
 **Buy gate:** No planned trades (pre-market: none executable). RBRK/DD would also gate-fail on weekly cap 3/3 + 6/6 slots; both have open scoreboard rows → no new rows.
 
 No trades. Week 22: 3/3 used. No ClickUp (no trade).
+
+### Dec 2 — Midday Scan (Day 107, Wednesday)
+
+**Run:** fired 16:09 UTC.
+
+**STEP 3 (cut losers):** None ≤ -7% (min TGT +1.72%). No cuts.
+
+**STEP 4 (tighten trails):** All <+15% (max DGX +10.35%) — no change.
+
+**STEP 5 (thesis check):** DGX $268.015 +10.35% (+1.58% day; new HWM $268.49), GS $852.67 +2.31% (+0.43% day; ex-div absorbed), HUM $425.00 +4.72% (+3.50% day; strongest mover, upside — Dec 10 investor update ahead), RIO $78.94 +1.88% (+1.49% day; new HWM $79.40), RTX $202.98 +4.99% (+1.38% day), TGT $171.585 +1.72% (+0.18% day; unconfirmed Roth Sell call — no price reaction, $14.7 above -7% cut $156.87) — all green, theses intact → no cuts.
+
+**STEP 6 (research):** No sharp downside moves; HUM +3.5% is upside on known catalysts → no Perplexity query, no RESEARCH-LOG addendum.
+
+**STEP 7 (verify):** `positions`: DGX 35, GS 11, HUM 22, RIO 224, RTX 47, TGT 55. `orders`: 7 GTC trails status new — GS 263e2db5 $773.262/HWM $859.18; RIO df290163 (114) $71.46/HWM $79.40; RIO 6588c09a (110) $71.46/HWM $79.40; HUM a28fe058 $386.199/HWM $429.11; TGT 7d9b79c5 $159.057/HWM $176.73; DGX 30c44a67 $241.641/HWM $268.49; RTX 313ded6c $185.0535/HWM $205.615. Equity $97,604.18 | Cash $32,837.81 (33.6%) | ~66.4% deployed (below 75-85% band). 6/6. Week 22: 3/3 used. Stop cushions: TGT ~7.3% (tightest), RTX ~8.8%, HUM ~9.1%, GS ~9.3%, RIO ~9.5%, DGX ~9.8%.
+
+**STEP 8 (notify):** No midday action → no ClickUp.
