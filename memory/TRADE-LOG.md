@@ -3748,3 +3748,21 @@ No trades. Week 22: 3/3 used. No ClickUp (no trade).
 | TGT | 55 | $168.678 | $175.75 | +2.61% | +$388.96 (+4.19%) | $159.057 (10% trail, GTC 7d9b79c5, HWM $176.73) |
 
 **Notes:** 1st consecutive no-trade day (week cap 3/3 hit). Week 22: 3/3 new trades. Broad strong up day, all 6 green: HUM +6.30% leader (Dec 10 investor update ahead), TGT +2.61%, DGX +2.36% (new HWM, +11.20% — closest to +15% tighten), RTX +1.64%, RIO +1.26%, GS +0.18% (ex-div). Day P&L vs Dec 1 logged EOD $96,738.58 (Alpaca last_equity $96,698.85; $39.73 drift — logged value used; marks 20:14 UTC, pre-close). Phase P&L -$1,877.68 (-1.88%) vs $100,000 start — best since drawdown. 6 positions, 66.53% deployed / 33.47% cash — **below 75-85% band**; 6/6, 0 open slots. Sector: HC 19.42% (DGX 9.63% + HUM 9.79%), Materials 17.98% (RIO), Staples 9.85% (TGT), A&D 9.75% (RTX), Financials 9.53% (GS); Utilities blocked. All <+15% → no trail tightening. No position at -7% cut. Trails ratcheted: DGX (HWM $268.37→$271.19, stop $241.533→$244.071), GS (HWM $851.97→$859.18, stop $766.773→$773.262), HUM (HWM $419.28→$437.49, stop $377.352→$393.741), RIO both lots (HWM →$79.40, stop →$71.46). Stop cushions: RTX ~9.1% (tightest), GS ~9.1%, RIO ~9.3%, TGT ~9.5%, DGX ~9.6%, HUM ~9.8%. 7 GTC stops resting (RIO split 114+110). L-046: pre-market cd9f53d (13:10), market-open 162bdc4 (13:17), midday 7b28a21 (16:09) on origin/main ✓ → no alert. Next: RBRK L-050 window closed (fail) → drop Dec 3; week cap 3/3 → no new entries until Mon Dec 7.
+
+### Dec 3 — Midday Scan (Day 108, Thursday)
+
+**Run:** fired 16:09 UTC.
+
+**Gap note:** Dec 3 Market-Open entry absent from TRADE-LOG and no market-open commit on origin/main (only pre-market 1b24e26). No trades were possible (week cap 3/3) — `orders closed` shows no Dec 3 fills. Operational alert sent (ex-L-046).
+
+**STEP 3 (cut losers):** None ≤ -7% (min GS +1.70%). No cuts.
+
+**STEP 4 (tighten trails):** All <+15% (max DGX +9.24%) — no change.
+
+**STEP 5 (thesis check):** DGX $265.31 +9.24% (-1.53% day; giveback from record high, no news), GS $847.61 +1.70% (+0.08% day; pre-mkt -2.4% recovered), HUM $435.635 +7.34% (+0.79% day; new HWM $441.21), RIO $80.22 +3.54% (+2.04% day; new HWM $80.29, JPM upgrade), RTX $204.76 +5.91% (+0.49% day; new HWM $206), TGT $177.01 +4.94% (+0.43% day; new HWM $178.41) — all green, theses intact → no cuts.
+
+**STEP 6 (research):** No sharp unexplained moves (DGX -1.5% largest, mild) → no Perplexity query, no RESEARCH-LOG addendum.
+
+**STEP 7 (verify):** `positions`: DGX 35, GS 11, HUM 22, RIO 224, RTX 47, TGT 55. `orders`: 7 GTC trails status new — GS 263e2db5 $773.262/HWM $859.18; RIO df290163 (114) $72.261/HWM $80.29; RIO 6588c09a (110) $72.261/HWM $80.29; HUM a28fe058 $397.089/HWM $441.21; TGT 7d9b79c5 $160.569/HWM $178.41; DGX 30c44a67 $244.071/HWM $271.19; RTX 313ded6c $185.40/HWM $206. Equity $98,363.67 | Cash $32,837.81 (33.4%) | ~66.6% deployed (below 75-85% band). 6/6. Week 22: 3/3 used. Stop cushions: DGX ~8.0% (tightest), GS ~8.8%, HUM ~8.9%, TGT ~9.3%, RTX ~9.5%, RIO ~9.9%.
+
+**STEP 8 (notify):** No midday trade action. Operational alert sent: Dec 3 market-open entry/commit missing.
