@@ -6198,3 +6198,71 @@ Week 22: 3/3 used — **no entries/adds possible until Week 23 (Dec 7).** 6/6, 6
 
 ### Decision
 **HOLD.** Week cap hit; no gate-eligible actions. No ClickUp (nothing urgent).
+
+## 2026-12-03 — Pre-market Research
+
+On-time run (fired ~13:07 UTC). Data 13:07-13:20 UTC. Regular session.
+
+### Account
+- Equity: $97,981.52 | last_equity $97,974.83 | Cash: $32,837.81 (33.51%) | Buying power: $313,753.63 (margin, effective) | `balance_asof` 2026-12-02 ✓.
+- Position MV: $65,143.71 (DGX 35, GS 11, HUM 22, RIO 224, RTX 47, TGT 55) — **66.49% deployed (below 75-85% band)**. 7 GTC trailing stops (10%), status new: GS 263e2db5 $773.262/HWM $859.18; RIO df290163 (114) + 6588c09a (110) $71.46/HWM $79.40; HUM a28fe058 $393.741/HWM $437.49; TGT 7d9b79c5 $159.057/HWM $176.73; DGX 30c44a67 $244.071/HWM $271.19; RTX 313ded6c $185.0535/HWM $205.615. Expiries Jan 15-Mar 1 2027 — none within 5 sessions.
+- Daytrade count: not returned; no day trades. Day 108, Thursday, **Week 22: 3/3 used — cap hit, no new entries/adds until Mon Dec 7.** **6/6, 0 open slots.** No-trade streak 1.
+- Market regime (HMM, SPY 2y daily): **Bull, confidence 93.8%**, 6 days in regime, 500 obs (from Bull 82.3%). Advisory only.
+- Held (Alpaca pre-mkt marks): DGX $269.43 +10.94% (9.4% to stop); GS $826.41 -0.85% (**-2.4% pre-mkt, 6.4% to stop — tightest**; no stock-specific news found; -7% cut $775.11); HUM $437.00 +7.68% (9.9%); RIO $79.51 +2.62% (10.1%); RTX $204.73 +5.89% (9.6%); TGT $174.12 +3.23% (8.7%; -7% cut $156.87). None at -7%. No tighten triggers (<+15%; DGX +10.94% closest).
+- Exposure: HC 19.43% (DGX 9.62% + HUM 9.81%); Materials 18.18% (RIO ≤20% ✓); A&D 9.82% (RTX); Staples 9.77% (TGT); Financials 9.28% (GS).
+
+### Market Context
+- Perplexity: 14 queries, sequential, all exit 0. No WebSearch fallback needed.
+- WTI/Brent: **WTI $87.13 (+0.16%), Brent $92.70 (+0.04%)** (02:13 UTC). Not a repeat of logged $86.49/$94.85 (dispersion <10%).
+- S&P futures: **7,372.75 -0.57%** (05:20 ET; ~7,369 -0.62% later). SPY IEX $731.34/$731.49 (13:07 UTC) **-1.01% vs Dec 2 close $738.845** — consistent, risk-off open.
+- VIX: **21.72 (+18.2%) vs prior close 18.38** (12:46 UTC, single-source). Not a repeat of logged 19.30. **<25 → throttle off.** Spike = watch.
+- Drivers: CRM -~10% on Q4 guide miss (software/AI-growth pressure); MU +2% (Goldman Buy); rising 10y + stronger USD; Middle East energy risk; NVDA GTC final day; TSLA shareholder meeting.
+- Today: **Jobless claims 8:30 ET** (cons 195k, prior 189k); **ISM Services 10:00 ET** (cons 54.5); Factory Orders. Next: jobs Dec 4, FOMC Dec 9, CPI Dec 10, PPI Dec 15.
+- Earnings BMO: RY, TD, CM, KR, DG, BF.B, HRL, VSCO, SAIC, DOO, REX, GCO, LE, CAL, CSIQ (none held/watched).
+- Sector momentum: Perplexity YTD (Dec 2: Energy +41.1%, Tech +15.0%, Industrials +9.6%, Financials +3.8%; Comm Svcs -5.8%; SPX +8.4%). 5-sess `bars` Nov 24→Dec 2 (operative): **XLC +5.83%, XLI +5.72%, XLE +5.28%**, XLK +4.41%, XLY +3.04%, XLB +2.70%, XLU +2.53% (blocked to Dec 4, L-049), XLF +1.92%, XLRE +0.83%, XLP -0.24%, XLV -0.52%; SPY +2.77%. Leaders: Comm Svcs, Industrials, Energy. Held laggards: HC (XLV), Staples (XLP), Financials (XLF, < SPY).
+- Held tickers:
+  - **DGX**: IsoPSA nationwide expansion (Cleveland Diagnostics); record high Dec 2, added to IBD Big Cap 20. Intact.
+  - **GS**: no fresh news (Perplexity re-served Nov 30 UBS Buy PT $1,010 — stale); GS FinServ conf Dec 8. Pre-mkt -2.4% ≈ broad risk-off + rates; cushion 6.4% → midday watch. Intact.
+  - **HUM**: FY26 guide reaffirmed; Raymond James Strong Buy PT $520 "Dec 3" (single-source, unverified → not counted); Dec 10 investor update. Intact.
+  - **RIO**: JPMorgan Neutral→Overweight PT 8,200p, "Positive Catalyst Watch" (date unverified); first Simandou cargo to Europe; 2027 guide Dec 14. Intact.
+  - **RTX**: F135 $2.53B Navy sustainment; SLCM-N agreement (undisclosed value). Intact.
+  - **TGT**: Roth Sell PT $142 re-surfaced (still dateless/unconfirmed — excluded, no thesis break); FY26 sales ~+6% outlook. Intact.
+- Watchlist:
+  - **DD**: Goldman Industrials & Materials conf fireside **10:10-10:45 ET today** (hard-dated event; outcome pending). FY26 EPS guide $7.47-7.52; $250M Q4 buyback. Dec 2 close $156.76.
+
+### Stall-Breaker
+Stall-breaker: not armed (streak 1 < 5; strategy 3-session trigger also not met).
+
+### Lessons Check
+- L-052 (top-sector name while Bear/High-Vol or VIX≥25) — trigger inactive (HMM Bull 93.8%, VIX 21.72). Logged anyway: top 5-sess sector XLC +5.83% (no name; book full + week cap). Complied.
+- L-051 ([throttle] tag) — throttle inactive → no [throttle] skips. Complied.
+- L-050 (no day-1 fade drops inside 2-session window) — **RBRK** window (Dec 1-2) closed; criterion (b) Dec 2 close $102.01 < pre-catalyst Nov 30 close $116.87 → **FAIL** (-12.72%) → dropped today per plan. Complied.
+- L-049 (Utilities blocked to Dec 4) — no Utilities names. Complied.
+- L-048 (skips vs SPY) — skip check logs SPY reference. Complied.
+- L-047 (1 per theme while Bear/High-Vol/VIX≥25) — trigger inactive; no entries possible (week cap). Complied.
+- Gate rule (Bear/High-Vol/VIX≥25 throttle) — **NOT triggered** (HMM Bull, VIX 21.72).
+- Deployment <50% pipeline rule — not triggered (66.49%). Deployment <75% rule → no fully-specified idea; per-name reason: **DD blocked by Week 22 cap 3/3 + 6/6 slots (catalyst event outcome pending until 10:45 ET)**. ✓
+
+### Yesterday's Skip Check
+Yesterday's skip check (Dec 2 bars close vs Ref; IEX quotes stale/wide → bars used; SPY Nov 25→Dec 2 +3.08%): RBRK -5.50%, DD +2.06% — skips look right so far (both lag SPY).
+
+### Watchlist Changes
+- DROP: **RBRK** (L-050 window closed, criterion (b) FAIL). Row stays open for scoring.
+- KEEP: **DD** (conf fireside today; evaluate Dec 4/Week 23 if commentary positive and slot opens).
+- ADD: none (6/6 + week cap 3/3; stall-breaker not armed).
+
+### Trade Ideas
+Week 22: 3/3 used — **no entries/adds possible until Week 23 (Dec 7).** 6/6, 66.49% deployed.
+1. **None executable.** Week-23 prep: DD (post-conf read), RTX/GS/TGT-sized adds toward 75% band (RIO near 20% cap).
+2. Defensive: GS 6.4% cushion (pre-mkt -2.4%), TGT unconfirmed Sell call — manage via stops/-7% rule; no pre-emptive exits.
+- No new scoreboard rows (no new names; DD/RBRK rows already on board).
+
+### Risk Factors
+- VIX spike +18% to 21.72; futures -0.6%; CRM-led software selloff + rising 10y/USD.
+- GS tightest cushion 6.4% (pre-mkt -2.4%).
+- HC/Staples/Financials lagging 5-sess (5 of 6 holdings outside top-3 sectors).
+- Claims + ISM Services today; jobs Dec 4; FOMC Dec 9.
+- Under-deployment (66%) persists — capped by week limit.
+
+### Decision
+**HOLD.** Week cap hit; no gate-eligible actions. No ClickUp (nothing urgent).
