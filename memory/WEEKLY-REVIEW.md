@@ -1734,3 +1734,106 @@ Deployment 38.22% / cash 61.78% — **below 75-85% band**. 4/6 positions, 2 open
 - New L-050/L-051/L-052. L-047/L-048/L-049 carry to Dec 4. Not a zero-trade week (HUM) — no STEP 5 escalation. No risk rules loosened.
 
 ### Overall Grade: C (zero breaches, chase/fade filters mostly right, HUM entered cleanly — but -5.10% vs S&P on 62-71% cash in a +5.6% week, 7:4 missed skips, WMT re-qualification missed, DGX gain partially round-tripped)
+
+## Week ending 2026-12-04
+
+### Stats
+
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $96,081.79 (Nov 27 logged EOD) |
+| Ending portfolio | $98,149.66 (Dec 4 live pull 20:16 UTC, pre-close; `balance_asof` 2026-12-03 — provisional) |
+| Week return | +$2,067.87 (+2.15%) |
+| S&P 500 week | -0.22% (SPY 728.86 -> 727.29, Nov 27 -> Dec 4 20:16 UTC via `alpaca.sh bars`; Perplexity HTTP 401 — no second source, provisional) |
+| Bot vs S&P | +2.37% |
+| Trades | 3 new (RIO Nov 30, GS Nov 30, RIO add Dec 1); 0 closed; open: 6 (DGX, GS, HUM, RIO, RTX, TGT); 3/3 weekly cap used (hit Tue) |
+| Win rate | n/a (0 closed) |
+| Best trade | DGX +11.02% open (+$936.78); this week's entries: RIO +3.55% (+$616.86) |
+| Worst trade | GS -1.79% open (-$164.18) |
+| Profit factor | n/a (no closed trades); realized $0. Exit slippage: none (0 exits) |
+
+### Skip Scoreboard
+
+| Ticker | Ref | +5d close | +5d % (Ref) | SPY +5d | Rel | Skip px -> +5d % | Verdict (abs / rel) |
+|--------|-----|-----------|-------------|---------|-----|------------------|---------------------|
+| DLTR | 140.285 | 148.455 (Nov 27) | +5.82% | +1.82% | +4.01 | — | missed / missed |
+| MDT | 100.63 | 95.44 (Nov 27) | -5.16% | +1.82% | -6.98 | — | avoided-loss / avoided |
+| A | 175.415 | 180.28 (Nov 27) | +2.77% | +1.82% | +0.95 | [throttle] $184.78 -> -0.44% | skip-right / neutral |
+| SJM | 133.68 | 130.51 (Nov 30) | -2.37% | +6.00% | -8.37 | — | skip-right / avoided |
+| UNH | 340.03 | 355.01 (Nov 30) | +4.41% | +6.00% | -1.60 | — | missed / neutral |
+| BURL | 245.43 | 240.67 (Nov 30) | -1.94% | +6.00% | -7.94 | — | skip-right / avoided |
+| BBY | 97.01 | 103.58 (Dec 1) | +6.77% | +2.30% | +4.48 | [throttle] $96.765 -> +7.27% | missed / missed |
+| DELL | 335.46 | 352.99 (Dec 1) | +5.23% | +2.30% | +2.93 | — | missed / neutral |
+| DE | 633.255 | 653.26 (Dec 1) | +3.16% | +2.30% | +0.86 | — | missed / neutral |
+| DKS | 133.58 | 149.95 (Dec 1) | +12.25% | +2.30% | +9.96 | chase $155.49 -> -4.95% | missed / missed (avoided from skip px) |
+| ANF | 168.165 | 187.30 (Dec 2) | +11.38% | +2.77% | +8.61 | chase = Ref -> +11.38% | missed / missed |
+| KSS | 25.35 | 26.63 (Dec 2) | +5.05% | +2.77% | +2.28 | chase = Ref -> +5.05% | missed / neutral |
+| EMBC | 8.07 | 8.034 (Dec 2) | -0.45% | +2.77% | -3.22 | chase = Ref -> -0.45% | skip-right / avoided |
+| SNY | 54.36 | 54.13 (Dec 3) | -0.42% | +3.11% | -3.53 | chase = Ref -> -0.42% | skip-right / avoided |
+| ECL | 308.81 | 312.39 (Dec 3) | +1.16% | +3.11% | -1.95 | — | skip-right / neutral |
+| DD | 153.60 | 160.25 (Dec 3) | +4.33% | +3.11% | +1.22 | — | missed / neutral |
+| RBRK | 107.945 | 118.745 (Dec 3) | +10.01% | +3.11% | +6.89 | — (earnings -13.72% Dec 1; L-050 fail, dropped) | missed / missed |
+| LIN | 524.54 | 528.10 (Dec 3) | +0.68% | +3.11% | -2.43 | [no-cat] | skip-right / neutral |
+| NUE | 248.125 | 262.93 (Dec 3) | +5.97% | +3.11% | +2.86 | — | missed / neutral |
+| VLGEA | 39.61 | 33.15 (Dec 3) | -16.31% | +3.11% | -19.42 | — | avoided-loss / avoided |
+| HUM | 406.43 | 431.56 (Dec 3) | +6.18% | +3.11% | +3.07 | — | n/a — entered Nov 27 (open +6.02%) |
+| RIO / GS | 76.55 / 813.10 | 80.235 / 818.52 (Dec 4, intraday) | +4.81% / +0.67% | -0.22% | +5.03 / +0.88 | — | n/a — entered Nov 30 |
+
+Verdicts (abs, by Ref): missed 11 (+74.37%) / skip-right 7 / avoided-loss 2 (-21.47%) — missed:avoided 11:2. **Relative (L-048): missed 5 / neutral 9 / avoided 6 — 5:6.** Absolute skew is beta: SPY +1.8% to +6.0% over the scored windows; 6 of 11 abs misses are rel-neutral. **Chase skips from skip px:** DKS -4.95% right; ANF +11.38% / KSS +5.05% missed; EMBC/SNY right — this week 3/5 right, cumulative 5/7. **[throttle] subset (L-051):** A -0.44% skip-right, BBY +7.27% missed — 1:0 missed:avoided (n=2; throttle off since Nov 30, HMM Bull). **[no-cat] subset:** LIN skip-right; cumulative 3:0 unchanged. **RBRK:** L-050 drop correct per rule (Dec 1 close -13.72% vs base) — then +19.2% Dec 1 -> Dec 4; one data point, no change. **Gate calibration verdict: calibrated** — rel 5:6 balanced; 4-wk rel trend avoided-leaning. Binding constraint this week was the 3/wk cap (hit Tue) + 6/6 slots, not the gate. **Pruned:** Nov 16-19 rows (ARMK, ACM, TGT, WWD, TSN, ENR, WMT, CVI, GLNG, PANW, WSM, ROST, BJ) — verdicts reported 2026-11-27.
+
+### Closed Trades
+
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No exits this week |
+
+### Open Positions at Week End
+
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| DGX | $242.87 (35 sh) | $269.635 | +$936.78 (+11.02%) | 10% trailing GTC 30c44a67, stop $244.242, HWM $271.38 |
+| GS | $833.45 (11 sh) | $818.525 | -$164.18 (-1.79%) | 10% trailing GTC 263e2db5, stop $773.262, HWM $859.18; -7% cut $775.11 |
+| HUM | $405.83 (22 sh) | $430.25 | +$537.24 (+6.02%) | 10% trailing GTC a28fe058, stop $397.089, HWM $441.21 |
+| RIO | $77.4812 (224 sh) | $80.235 | +$616.86 (+3.55%) | 10% trailing GTC df290163 (114) + 6588c09a (110), stop $72.72, HWM $80.80 |
+| RTX | $193.34 (47 sh) | $206.03 | +$596.43 (+6.56%) | 10% trailing GTC 313ded6c, stop $188.793, HWM $209.77 |
+| TGT | $168.678 (55 sh) | $177.26 | +$472.01 (+5.09%) | 10% trailing GTC 7d9b79c5, stop $162.774, HWM $180.86 |
+
+Deployment 66.5% / cash 33.5% — **below 75-85% band** (up from 38%). 6/6 positions, 0 open slots. Sector: HC 19.3% (DGX+HUM), Materials 18.3% (RIO), Staples 9.9%, A&D 9.9%, Financials 9.2%; Utilities block lapsed Dec 4 (L-049). HMM Bull 97.2%, throttle off. 5 of 6 holdings in sectors lagging SPY 5-sess (XLV -0.60%, XLP -0.66%, XLF +0.18%, XLB +1.97% vs SPY +3.11%; XLK +7.25% leads). All 7 stops GTC, verified. Phase P&L -1.85% (from -3.92%).
+
+### What Worked
+
+- +2.37% vs S&P; phase P&L -3.92% -> -1.85%; 5 of 6 positions green.
+- RIO + GS entered same-day on dated UBS upgrades, chase +0.68% / +2.39% — clean gate execution; deployment 38% -> 66%.
+- Trails ratcheted every session (all 6 HWMs raised); no stop lowered; zero rule breaches.
+- Midday backfilled Dec 1's unlogged RIO add from live Alpaca state and alerted same session.
+- Chase bar avoided DKS (-4.95% from skip px); relative skip ledger balanced 5:6.
+
+### What Didn't Work
+
+- Market-open routine failed 3/5 sessions: Dec 1 traded but never logged/committed; Dec 3 and Dec 4 no run.
+- Perplexity down (402 Dec 4 pre-market, 401 this review) — catalysts/VIX unverified; S&P week single-sourced.
+- 3/wk cap consumed by Tuesday at ~9% sizing each → idle Wed-Fri at 66.5%, below band.
+- Book concentrated in lagging sectors (HC/Staples/Financials/Materials) while XLK/XLI/XLE led.
+- RIO add split stops into 2 GTC orders instead of a single 224-sh trail (full coverage, but messier).
+
+### Key Lessons
+
+- With 3 trades/week, ~9% sizing cannot close a 37-pt deployment gap — size per entry must scale to the gap (within the 20% cap).
+- Rule 9 (follow sector momentum) isn't enforced at the gate — catalyst quality picked names in lagging sectors.
+- A routine that trades without committing is the worst failure mode — the log lost the reasoning; owner-side schedule repair needed.
+- L-047/L-048/L-049 complied 2 straight weeks — promoted.
+
+### Adjustments for Next Week
+
+- While deployment <75%, size each new entry at 12-15% of equity (capped by the 20% position, 40% sector, 25% theme caps and the gap to 80%), log the gap math at the gate (L-053).
+- Each pre-market ranks every candidate by its sector's 5-session momentum rank; when 2+ names clear the gate, market-open takes the top-3-sector name first and logs the rank (L-054).
+- Each EOD tallies week-to-date missed routine runs; a 2nd miss of the same routine in a week escalates via ClickUp as "owner action: schedule repair"; midday reconciles `orders closed` vs TRADE-LOG before its own steps (L-055).
+
+### Rule Changes This Week
+
+- L-047 (1 position per theme while Bear/High-Vol or VIX >= 25) promoted to Buy-Side Gate — complied every gate check Nov 20-Dec 4 (theme counts logged for HUM, RIO, GS). Tightening only. Changelog row added.
+- L-049 generalized to Sell-Side Rules: after a 2-failure sector exit, sector blocked 10 sessions; re-entry needs sector ETF 5-sess momentum positive AND two-source dated catalyst. Complied Nov 20-Dec 4 (zero Utilities entries). Tightening/clarification only. Changelog row added.
+- L-048 (skips scored vs SPY) promoted to Operational Rules — reported in 2 straight reviews (Nov 27, Dec 4). Measurement only. Changelog row added.
+- New L-053/L-054/L-055. L-050/L-051/L-052 carry to Dec 11. Not a zero-trade week — no STEP 5 escalation. No risk rules loosened.
+
+### Overall Grade: B (+2.37% vs S&P, phase drawdown halved, clean RIO/GS entries, zero breaches — but market-open routine failed 3/5 sessions, research degraded by Perplexity outage, 66.5% deployed in lagging sectors)
