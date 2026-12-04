@@ -120,6 +120,9 @@ If any fail, the trade is skipped and the reason is logged.
   candidates from >=2 sectors, each with a hard-dated catalyst (earnings
   / event) today or in the next 2 sessions; market-open logs pass/fail
   per name. If <3 exist, log the calendar scan used. Process only.
+- While the HMM regime is Bear/High-Vol or VIX >= 25, an entry that
+  would hold a 2nd position in the same sub-industry/theme is a
+  concentration skip; log the theme count at every gate check.
 
 ## Sell-Side Rules
 
@@ -136,6 +139,10 @@ Evaluated at the midday scan and opportunistically:
 - If position is up +15% or more, tighten trailing stop to 7%.
 - If a sector has two consecutive failed trades, exit all positions in
   that sector.
+- After a 2-failure sector exit, no new entry in that sector for 10
+  trading sessions; after that, re-entry only if the sector ETF's
+  5-session momentum is positive AND the catalyst is two-source dated.
+  Every gate check on a blocked/re-entering sector logs "blocked/pass".
 
 ## Entry Checklist
 
@@ -176,6 +183,9 @@ Evaluated at the midday scan and opportunistically:
 - For every exit, log fill vs. the cut/stop level (% slippage) in
   TRADE-LOG; each weekly review reports total exit slippage.
   Measurement only.
+- Each weekly review logs every scored skip row's SPY +5d % over the
+  same window and a relative verdict (rel = row % - SPY %; missed >= +3,
+  avoided <= -3) next to the absolute verdict. Measurement only.
 
 ## Rule Changelog
 
@@ -222,3 +232,6 @@ max 3 trades/week, no options) may be tightened but NEVER loosened.
 | 2026-11-20 | Buy-Side Gate | (none) -> Bear/High-Vol or VIX >= 25: max 1 entry/session, only after SPY first 30 min > prior close | Promoted from LESSONS.md L-043 (2026-11-06), complied at every gate check for 2 straight weeks (Nov 6-20): Nov 10 NRG and Nov 17 ACM sessions blocked, Nov 18 capped at 1 (TGT), Nov 20 logged; SPY -7.98% week Nov 13-20, bot -1.53%. Tightening only, not a risk-rule loosening. |
 | 2026-11-27 | Operational Rules | (none) -> EOD verifies today's routine commits on origin/main; missing/off-main/late -> same-session ClickUp alert | Promoted from LESSONS.md L-046 (2026-11-13), complied every EOD for 2 straight weeks (Nov 13-27); caught Nov 25 midday left off-main (dreamy-curie-d0k7wf) and alerted same session. Process only, not a risk-rule change. |
 | 2026-11-27 | Buy-Side Gate | (none) -> while deployment <50%, pre-market lists >=3 hard-dated candidates from >=2 sectors; market-open logs pass/fail per name | Promoted from LESSONS.md L-045 (2026-11-13), complied every pre-market for 2 straight weeks (Nov 16-27; 3-6 names / 2-4 sectors); produced HUM entry Nov 27 (deployment 29% -> 38%). Process only — gate unchanged, not a risk-rule loosening. |
+| 2026-12-04 | Buy-Side Gate | (none) -> Bear/High-Vol or VIX >= 25: max 1 held position per sub-industry/theme; theme count logged every gate check | Promoted from LESSONS.md L-047 (2026-11-20), complied every gate check for 2 straight weeks (Nov 20-Dec 4; HUM, RIO, GS theme counts logged); origin CEG+NRG AI-power pair both failed (-$792.20) forcing a Utilities exit. Tightening only, not a risk-rule loosening. |
+| 2026-12-04 | Sell-Side Rules | sector exit after 2 failures, no re-entry condition -> 10-session block, then re-entry only with sector ETF 5-sess momentum positive AND two-source dated catalyst | Generalized from LESSONS.md L-049 (2026-11-20), complied Nov 20-Dec 4 (zero Utilities entries; block lapsed Dec 4 with XLU +2.37% 5-sess, no qualifying catalyst). Tightening/clarification only, not a risk-rule loosening. |
+| 2026-12-04 | Operational Rules | (none) -> weekly review scores every skip row vs SPY over the same window with a relative verdict | Promoted from LESSONS.md L-048 (2026-11-20), reported in 2 straight reviews (Nov 27: abs 7:4 / rel 7:3; Dec 4: abs 11:2 / rel 5:6 — absolute skew was beta). Measurement only, not a risk-rule change. |

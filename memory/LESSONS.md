@@ -7,6 +7,41 @@ review retires/promotes/prunes (see weekly-review STEP 4.5).
 
 ## Active Lessons
 
+### L-055 — Escalate repeated routine misses; reconcile fills at midday
+- Date: 2026-12-04 | Source: WEEKLY-REVIEW 2026-12-04 (market-open
+  routine missed 3/5 sessions: Dec 1 RIO add filled but never logged or
+  committed — midday backfilled; Dec 3 and Dec 4 no run)
+- Lesson: Same-session alerts fire per miss, but a recurring miss needs
+  owner-side schedule repair; a run that trades without logging loses
+  its reasoning.
+- Directive: Each EOD logs the week-to-date missed-run tally per routine;
+  on a 2nd miss of the same routine in a week, that EOD's ClickUp names
+  it "owner action: schedule repair". Each midday reconciles `orders
+  closed` (today's fills) vs TRADE-LOG before STEP 3 and backfills any
+  gap. Process only.
+- Status: active | Review-by: 2026-12-18
+
+### L-054 — Prefer top-3 momentum-sector names at the gate
+- Date: 2026-12-04 | Source: WEEKLY-REVIEW 2026-12-04 (5 of 6 holdings
+  in sectors lagging SPY 5-sess: XLV -0.60%, XLP -0.66%, XLF +0.18%,
+  XLB +1.97% vs SPY +3.11%; XLK +7.25% / XLI +5.78% / XLE +3.19% led)
+- Lesson: Catalyst quality alone picked names in lagging sectors; core
+  rule 9 (follow sector momentum) isn't applied at selection.
+- Directive: Each pre-market logs every candidate's sector 5-sess
+  momentum rank; when 2+ names clear the gate in one session, market-open
+  takes the top-3-sector name first and logs the rank. Gate unchanged.
+- Status: active | Review-by: 2026-12-18
+
+### L-053 — Size entries to the deployment gap while under band
+- Date: 2026-12-04 | Source: WEEKLY-REVIEW 2026-12-04 (3/wk cap hit Dec
+  1 at ~9% sizing each — RIO 9.1%, GS 9.5%, RIO add ~8.9% — leaving
+  deployment 66.5% idle Wed-Fri, below the 75-85% band)
+- Lesson: Three ~9% trades a week cannot close a 30+ pt deployment gap.
+- Directive: While deployment <75% at a gate check, size each new entry
+  at 12-15% of equity, bounded by the 20% position / 40% sector / 25%
+  theme caps, cash, and the gap to 80%; log the gap math. Caps unchanged.
+- Status: active | Review-by: 2026-12-18
+
 ### L-052 — Pipeline weights the leading defensive sector in Bear/High-Vol
 - Date: 2026-11-27 | Source: WEEKLY-REVIEW 2026-11-27 (Staples skips
   TSN +6.89% / ENR +14.98% / WMT +3.03% all missed while XLP led and
@@ -42,37 +77,6 @@ review retires/promotes/prunes (see weekly-review STEP 4.5).
   name before any drop. Process only — gate unchanged.
 - Status: active | Review-by: 2026-12-11
 
-### L-049 — Utilities blocked after 2 consecutive failures; defined re-entry
-- Date: 2026-11-20 | Source: WEEKLY-REVIEW 2026-11-20 (NRG -7% cut Nov
-  17 -$651.15, CEG trail stop Nov 19 -$141.05 → Utilities sector exit;
-  strategy rule has no stated re-entry condition)
-- Lesson: "Exit a sector after 2 failed trades" lacked a re-entry bar.
-- Directive: No new Utilities entry before 2026-12-04; after that, only
-  if XLU 5-session momentum is positive AND the catalyst is two-source
-  dated. Every gate check on a Utilities name logs "L-049 blocked/pass".
-- Status: active | Review-by: 2026-12-04
-
-### L-048 — Score skips vs SPY as well as absolute
-- Date: 2026-11-20 | Source: WEEKLY-REVIEW 2026-11-20 (SPY -7.98% week;
-  absolute avoided-loss verdicts in a broad selloff are mostly beta)
-- Lesson: Absolute +5d verdicts can't separate selection from market drift.
-- Directive: Each weekly review logs every scored row's SPY +5d % over
-  the same window and a relative verdict (rel = row % - SPY %; missed
-  >= +3, avoided <= -3) next to the absolute verdict. Measurement only.
-- Status: active | Review-by: 2026-12-04
-
-### L-047 — One position per theme while regime is Bear/High-Vol
-- Date: 2026-11-20 | Source: WEEKLY-REVIEW 2026-11-20 (CEG+NRG AI-power
-  pair, 18.8% < 25% theme cap, both failed Nov 17/19 → forced Utilities
-  exit, -$792.20 combined)
-- Lesson: Two same-theme names are one correlated bet with double
-  sector-exit risk.
-- Directive: While HMM regime is Bear/High-Vol or VIX >= 25, an entry
-  that would hold a 2nd position in the same sub-industry/theme is a
-  concentration skip; log the theme count at every gate check.
-  Tightening only.
-- Status: active | Review-by: 2026-12-04
-
 Template:
 
 ### L-NNN — <short title>
@@ -82,6 +86,18 @@ Template:
 - Status: active | Review-by: YYYY-MM-DD
 
 ## Retired Lessons
+
+- L-047, "One position per theme while regime is Bear/High-Vol",
+  retired 2026-12-04, promoted to a permanent Buy-Side Gate rule after 2
+  straight weeks of compliance (Nov 20-Dec 4; theme counts logged for
+  HUM, RIO, GS). Tightening only.
+- L-048, "Score skips vs SPY as well as absolute", retired 2026-12-04,
+  promoted to a permanent Operational Rule (measurement) — reported in
+  the Nov 27 and Dec 4 reviews (Dec 4: abs 11:2 vs rel 5:6).
+- L-049, "Utilities blocked after 2 consecutive failures; defined
+  re-entry", retired 2026-12-04, generalized into a permanent Sell-Side
+  Rule (10-session block + momentum/two-source re-entry) after full
+  compliance Nov 20-Dec 4 (zero Utilities entries).
 
 - L-046, "Verify routine commits on main at EOD; alert same session",
   retired 2026-11-27, promoted to a permanent Operational Rule after 2
@@ -322,39 +338,26 @@ than 10 sessions are pruned.
 
 | Date | Ticker | Decision | Ref close | +5d % | Verdict |
 |------|--------|----------|-----------|-------|---------|
-| 2026-11-16 | ARMK | HOLD pre-market — new watchlist add (Disc), FQ4 BMO today, print not yet indexed; flagged for market-open hard-check, entry ≤$57.50 / -7% cut / target $66.10 | 53.89 | +5.27% | missed (rel +9.47 missed; fade, no bars) |
-| 2026-11-16 | ACM | HOLD — new watchlist add (Industrials, leader), FQ4 AMC today hard-dated, no catalyst yet; Nov 17 hard-check, entry ≤$75 / -7% cut / target ~$86 | 70.53 | +14.45% | missed by Ref (rel +18.66 missed); skip px $80.785 -> -0.07% skip-right |
-| 2026-11-16 | TGT | HOLD — new watchlist add (Staples), Q3 BMO Nov 18 hard-dated, no catalyst yet; +70% YTD chase-sensitive | 161.44 | +4.17% | n/a — entered Nov 18 |
-| 2026-11-16 | WWD | HOLD — new watchlist add (Industrials/A&D), FQ4 AMC Nov 18 hard-dated, no catalyst yet | 329.82 | +5.78% | missed (rel +9.99 missed) |
-| 2026-11-16 | TSN | HOLD — new watchlist add (Staples), FQ4 BMO today, print not yet indexed; consensus EPS -43% y/y, weak setup | 58.86 | +6.89% | missed (rel +11.09 missed) |
-| 2026-11-17 | ENR | HOLD — stall-breaker refresh add (Staples), FQ4 BMO today: adj EPS $1.37 vs $1.31 beat / rev miss / FY27 organic flat-to-down, single-source; mixed | 24.365 | +14.98% | missed (rel +17.84 missed) |
-| 2026-11-17 | WMT | HOLD — stall-breaker refresh add (Staples, leader), Q3 BMO Nov 19 hard-dated, no catalyst yet; Nov 19 hard-check | 128.44 | +3.03% | missed (rel +5.88 missed); fade px $125.28 -> +5.63% |
-| 2026-11-17 | CVI | HOLD — stall-breaker refresh add (Energy), Mizuho Underperform→Neutral Nov 16 w/ PT cut $52→$47 — weak, thin vol | 39.14 | -19.52% | avoided-loss (rel -16.66 avoided) |
-| 2026-11-17 | GLNG | HOLD — stall-breaker refresh add (Energy), Q3 Nov 18 hard-dated, no catalyst yet | 41.39 | -4.34% | avoided-loss (rel -1.48 neutral); fade px $41.00 -> -3.43% |
-| 2026-11-19 | PANW | HOLD pre-market — new watchlist add (Tech), FQ1 AMC Nov 18 beat + FY27 rev/EPS guide raise (two-source: Perplexity + SEC 8-K), pre-mkt ~+9.6%; XLK weakest sector; secondary market-open hard-check, entry ≤$380 / -7% cut / target ~$437 | 339.68 | +7.99% | missed by Ref (rel +8.19 missed); skip px $362.00 -> +1.33% skip-right |
-| 2026-11-19 | WSM | HOLD — new watchlist add (Disc), Q3 BMO today, print not yet indexed | 259.94 | -18.16% | avoided-loss (rel -17.95 avoided); fade px $244.135 -> -12.86% |
-| 2026-11-19 | ROST | HOLD — new watchlist add (Disc), Q3 AMC today hard-dated, no catalyst yet; Nov 20 hard-check | 227.61 | -1.59% | skip-right (rel -1.39 neutral) |
-| 2026-11-19 | BJ | HOLD — new watchlist add (Staples), Q3 BMO Nov 20 hard-dated, no catalyst yet | 110.90 | -9.43% | avoided-loss (rel -9.23 avoided); fade px $106.20 -> -5.42% |
-| 2026-11-20 | DLTR | HOLD — new watchlist add (Staples/Disc), Q3 BMO Nov 24 hard-dated, no catalyst yet (L-045 pipeline) | 140.285 | | |
-| 2026-11-20 | MDT | HOLD — new watchlist add (Health Care), FQ2 BMO Nov 24 hard-dated, no catalyst yet (L-045 pipeline) | 100.63 | | |
-| 2026-11-20 | A | HOLD — new watchlist add (Health Care), FQ4 AMC Nov 23 hard-dated, no catalyst yet (L-045 pipeline) | 175.415 | | |
-| 2026-11-23 | SJM | HOLD — stall-breaker refresh add (Staples/packaged foods), FQ2 BMO Nov 24 hard-dated, no catalyst yet | 133.68 | | |
-| 2026-11-23 | UNH | HOLD pre-market — stall-breaker refresh add (HC/managed care), TD Cowen Hold→Buy PT $455 dated Nov 20, single-source (WebSearch unconfirmed); market-open hard-check, entry ≤$355 / -7% cut / target ~$398 | 340.03 | | |
-| 2026-11-23 | BURL | HOLD — stall-breaker refresh add (Disc/off-price), Q3 BMO Nov 24 hard-dated, no catalyst yet | 245.43 | | |
-| 2026-11-24 | BBY | HOLD pre-market — stall-breaker refresh add (Disc, leader), Q3 FY27 beat + FY27 guide raise today (two-source: Perplexity + CNBC/8-K); alternate market-open hard-check, entry ≤$106 / -7% cut / target +15% | 97.01 | | |
-| 2026-11-24 | DELL | HOLD — stall-breaker refresh add (Tech), FQ3 AMC today hard-dated, no catalyst yet; Nov 25 hard-check | 335.46 | | |
-| 2026-11-24 | DE | HOLD — stall-breaker refresh add (Industrials), FQ4 BMO Nov 25 hard-dated, no catalyst yet | 633.255 | | |
-| 2026-11-24 | DKS | HOLD — chase skip (Disc), Q3 beat + FY EPS raise Nov 24 (Perplexity), pre-mkt +16.40% vs Nov 23 base $133.58 ≥15% bar; skip px $155.49 | 133.58 | | |
-| 2026-11-25 | ANF | HOLD — chase skip (Disc), Q3 beat + FY raise Nov 24 (Perplexity), Nov 24 close +19.88% vs Nov 23 base $140.28 ≥15% bar; skip px $168.165 (Nov 24 close, no pre-mkt print) | 168.165 | | |
-| 2026-11-25 | KSS | HOLD — chase skip (Disc), Q3 beat + FY raise Nov 24 (one-off-heavy EPS, Perplexity), Nov 24 close +19.52% vs Nov 23 base $21.21 ≥15% bar; skip px $25.35 (Nov 24 close) | 25.35 | | |
-| 2026-11-25 | EMBC | HOLD — chase skip (HC), FQ4 beat Nov 24 BMO (Perplexity), Nov 24 close +40.35% vs Nov 23 base $5.75 ≥15% bar; skip px $8.07 (Nov 24 close) | 8.07 | | |
-| 2026-11-26 | SNY | HOLD — chase skip (HC/pharma), Insmed $41B acquisition Nov 24 (Perplexity, bars-confirmed), Nov 25 close +16.23% vs Nov 23 base $46.77 ≥15% bar; skip px $54.36 (Nov 25 close) | 54.36 | | |
-| 2026-11-26 | ECL | HOLD — stall-breaker refresh add (Materials, leader), PT raises/Investor Day Nov 13-19 stale (>2 sessions), no fresh catalyst | 308.81 | | |
-| 2026-11-26 | DD | HOLD — stall-breaker refresh add (Materials, leader), BMO top pick Nov 19 stale (>2 sessions), no fresh catalyst | 153.60 | | |
-| 2026-11-26 | RBRK | HOLD — new watchlist add (Tech), FQ3 AMC Nov 30 hard-dated, no catalyst yet (L-045 pipeline); XLK weakest | 107.945 | | |
-| 2026-11-27 | HUM | HOLD pre-market — stall-breaker refresh add (HC/managed care), KeyBanc Overweight PT $500 Nov 24 + TD Cowen Buy Nov 20 (two-source: gngresearch + fintel); primary market-open hard-check, entry ≤$420 / -7% cut / target ~$483 | 406.43 | | |
-| 2026-11-27 | LIN | HOLD — stall-breaker refresh add (Materials, leader) [no-cat], Q3 beat + Barclays PT raise dateless | 524.54 | | |
-| 2026-11-27 | NUE | HOLD — stall-breaker refresh add (Materials, leader), UBS Neutral→Buy PT $307 Nov 16 stale (>2 sessions) | 248.125 | | |
-| 2026-11-27 | VLGEA | HOLD — stall-breaker refresh add (Staples, loosened floor, ADV ~2.1k), FQ1 BMO ~Dec 1 hard-dated (unconfirmed), no catalyst yet | 39.61 | | |
-| 2026-11-30 | RIO | HOLD pre-market — new watchlist add (Materials, leader XLB +5.53% 5-sess), UBS Neutral→Buy Nov 30 (PT cut £73→£70; multi-source); primary market-open hard-check, entry ≤$80 / -7% cut / target ~$92 | 76.55 | | |
-| 2026-11-30 | GS | HOLD pre-market — new watchlist add (Financials), UBS Neutral→Buy PT $1,010 Nov 30 (multi-source); secondary market-open hard-check, entry ≤$845 / -7% cut / target ~$972 | 813.10 | | |
+| 2026-11-20 | DLTR | HOLD — new watchlist add (Staples/Disc), Q3 BMO Nov 24 hard-dated, no catalyst yet (L-045 pipeline) | 140.285 | +5.82% | missed (rel +4.01 missed) |
+| 2026-11-20 | MDT | HOLD — new watchlist add (Health Care), FQ2 BMO Nov 24 hard-dated, no catalyst yet (L-045 pipeline) | 100.63 | -5.16% | avoided-loss (rel -6.98 avoided) |
+| 2026-11-20 | A | HOLD — new watchlist add (Health Care), FQ4 AMC Nov 23 hard-dated, no catalyst yet (L-045 pipeline) | 175.415 | +2.77% | skip-right (rel +0.95 neutral); [throttle] skip px $184.78 -> -0.44% |
+| 2026-11-23 | SJM | HOLD — stall-breaker refresh add (Staples/packaged foods), FQ2 BMO Nov 24 hard-dated, no catalyst yet | 133.68 | -2.37% | skip-right (rel -8.37 avoided) |
+| 2026-11-23 | UNH | HOLD pre-market — stall-breaker refresh add (HC/managed care), TD Cowen Hold→Buy PT $455 dated Nov 20, single-source (WebSearch unconfirmed); market-open hard-check, entry ≤$355 / -7% cut / target ~$398 | 340.03 | +4.41% | missed (rel -1.60 neutral) |
+| 2026-11-23 | BURL | HOLD — stall-breaker refresh add (Disc/off-price), Q3 BMO Nov 24 hard-dated, no catalyst yet | 245.43 | -1.94% | skip-right (rel -7.94 avoided) |
+| 2026-11-24 | BBY | HOLD pre-market — stall-breaker refresh add (Disc, leader), Q3 FY27 beat + FY27 guide raise today (two-source: Perplexity + CNBC/8-K); alternate market-open hard-check, entry ≤$106 / -7% cut / target +15% | 97.01 | +6.77% | missed (rel +4.48 missed); [throttle] skip px $96.765 -> +7.27% |
+| 2026-11-24 | DELL | HOLD — stall-breaker refresh add (Tech), FQ3 AMC today hard-dated, no catalyst yet; Nov 25 hard-check | 335.46 | +5.23% | missed (rel +2.93 neutral) |
+| 2026-11-24 | DE | HOLD — stall-breaker refresh add (Industrials), FQ4 BMO Nov 25 hard-dated, no catalyst yet | 633.255 | +3.16% | missed (rel +0.86 neutral) |
+| 2026-11-24 | DKS | HOLD — chase skip (Disc), Q3 beat + FY EPS raise Nov 24 (Perplexity), pre-mkt +16.40% vs Nov 23 base $133.58 ≥15% bar; skip px $155.49 | 133.58 | +12.25% | missed by Ref (rel +9.96 missed); skip px $155.49 -> -4.95% avoided |
+| 2026-11-25 | ANF | HOLD — chase skip (Disc), Q3 beat + FY raise Nov 24 (Perplexity), Nov 24 close +19.88% vs Nov 23 base $140.28 ≥15% bar; skip px $168.165 (Nov 24 close, no pre-mkt print) | 168.165 | +11.38% | missed (rel +8.61 missed); Ref = skip px |
+| 2026-11-25 | KSS | HOLD — chase skip (Disc), Q3 beat + FY raise Nov 24 (one-off-heavy EPS, Perplexity), Nov 24 close +19.52% vs Nov 23 base $21.21 ≥15% bar; skip px $25.35 (Nov 24 close) | 25.35 | +5.05% | missed (rel +2.28 neutral); Ref = skip px |
+| 2026-11-25 | EMBC | HOLD — chase skip (HC), FQ4 beat Nov 24 BMO (Perplexity), Nov 24 close +40.35% vs Nov 23 base $5.75 ≥15% bar; skip px $8.07 (Nov 24 close) | 8.07 | -0.45% | skip-right (rel -3.22 avoided) |
+| 2026-11-26 | SNY | HOLD — chase skip (HC/pharma), Insmed $41B acquisition Nov 24 (Perplexity, bars-confirmed), Nov 25 close +16.23% vs Nov 23 base $46.77 ≥15% bar; skip px $54.36 (Nov 25 close) | 54.36 | -0.42% | skip-right (rel -3.53 avoided) |
+| 2026-11-26 | ECL | HOLD — stall-breaker refresh add (Materials, leader), PT raises/Investor Day Nov 13-19 stale (>2 sessions), no fresh catalyst | 308.81 | +1.16% | skip-right (rel -1.95 neutral) |
+| 2026-11-26 | DD | HOLD — stall-breaker refresh add (Materials, leader), BMO top pick Nov 19 stale (>2 sessions), no fresh catalyst | 153.60 | +4.33% | missed (rel +1.22 neutral) |
+| 2026-11-26 | RBRK | HOLD — new watchlist add (Tech), FQ3 AMC Nov 30 hard-dated, no catalyst yet (L-045 pipeline); XLK weakest | 107.945 | +10.01% | missed (rel +6.89 missed); L-050 drop Dec 2 per rule |
+| 2026-11-27 | HUM | HOLD pre-market — stall-breaker refresh add (HC/managed care), KeyBanc Overweight PT $500 Nov 24 + TD Cowen Buy Nov 20 (two-source: gngresearch + fintel); primary market-open hard-check, entry ≤$420 / -7% cut / target ~$483 | 406.43 | +6.18% | n/a — entered Nov 27 |
+| 2026-11-27 | LIN | HOLD — stall-breaker refresh add (Materials, leader) [no-cat], Q3 beat + Barclays PT raise dateless | 524.54 | +0.68% | skip-right (rel -2.43 neutral) [no-cat] |
+| 2026-11-27 | NUE | HOLD — stall-breaker refresh add (Materials, leader), UBS Neutral→Buy PT $307 Nov 16 stale (>2 sessions) | 248.125 | +5.97% | missed (rel +2.86 neutral) |
+| 2026-11-27 | VLGEA | HOLD — stall-breaker refresh add (Staples, loosened floor, ADV ~2.1k), FQ1 BMO ~Dec 1 hard-dated (unconfirmed), no catalyst yet | 39.61 | -16.31% | avoided-loss (rel -19.42 avoided) |
+| 2026-11-30 | RIO | HOLD pre-market — new watchlist add (Materials, leader XLB +5.53% 5-sess), UBS Neutral→Buy Nov 30 (PT cut £73→£70; multi-source); primary market-open hard-check, entry ≤$80 / -7% cut / target ~$92 | 76.55 | +4.81% | n/a — entered Nov 30 |
+| 2026-11-30 | GS | HOLD pre-market — new watchlist add (Financials), UBS Neutral→Buy PT $1,010 Nov 30 (multi-source); secondary market-open hard-check, entry ≤$845 / -7% cut / target ~$972 | 813.10 | +0.67% | n/a — entered Nov 30 |
