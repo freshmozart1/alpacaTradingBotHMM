@@ -6266,3 +6266,71 @@ Week 22: 3/3 used — **no entries/adds possible until Week 23 (Dec 7).** 6/6, 6
 
 ### Decision
 **HOLD.** Week cap hit; no gate-eligible actions. No ClickUp (nothing urgent).
+
+## 2026-12-04 — Pre-market Research
+
+On-time run (fired ~13:05 UTC). Data 13:05-13:20 UTC. Regular session (jobs day).
+
+### Account
+- Equity: $98,169.62 | last_equity $98,152.71 | Cash: $32,837.81 (33.45%) | Buying power: $314,280.31 (margin, effective) | `balance_asof` 2026-12-03 ✓.
+- Position MV: $65,331.81 (DGX 35, GS 11, HUM 22, RIO 224, RTX 47, TGT 55) — **66.55% deployed (below 75-85% band)**. 7 GTC trailing stops (10%), status new: GS 263e2db5 $773.262/HWM $859.18; RIO df290163 (114) + 6588c09a (110) $72.2925/HWM $80.325; HUM a28fe058 $397.089/HWM $441.21; TGT 7d9b79c5 $160.569/HWM $178.41; DGX 30c44a67 $244.071/HWM $271.19; RTX 313ded6c $185.535/HWM $206.15. Expiries Jan 15-Mar 1 2027 — none within 5 sessions.
+- Daytrade count: not returned; no day trades. Day 109, Friday, **Week 22: 3/3 used — cap hit, no new entries/adds until Mon Dec 7.** **6/6, 0 open slots.** No-trade streak 2.
+- Market regime (HMM, SPY 2y daily): **Bull, confidence 97.2%**, 7 days in regime, 500 obs (from Bull 93.8%). Advisory only.
+- Held (Alpaca pre-mkt marks): DGX $264.55 +8.93% (7.7% to stop — tightest; no pre-mkt print); GS $841.50 +0.97% (8.1%; -7% cut $775.11); HUM $437.02 +7.69% (9.1%); RIO $79.17 +2.18% (-1.2% pre-mkt; 8.7%); RTX $207.19 +7.16% (+0.8% pre-mkt, above HWM; 10.5%); TGT $176.90 +4.88% (9.2%). None at -7%. No tighten triggers (<+15%).
+- Exposure: HC 19.21% (DGX 9.43% + HUM 9.79%); Materials 18.06% (RIO ≤20% ✓); A&D 9.92% (RTX); Staples 9.91% (TGT); Financials 9.43% (GS).
+- Operational: `git log origin/main` Dec 3 — pre-market 1b24e26, midday 76e80b9, EOD 362737e ✓; **market-open commit missing** — ClickUp alert already sent by Dec 3 midday → no duplicate.
+
+### Market Context
+- **Perplexity DOWN: HTTP 402 (payment required) on query 3, then 429.** 2/7 macro queries returned; rest + all per-ticker queries via **WebSearch fallback** (results thin/mostly stale). ClickUp alert sent.
+- WTI/Brent: **WTI $82.31 (-2.43%), Brent $90.59 (-2.53%)** (oilprice.com; FT Brent $90.61 12:36 GMT; goldoilprice WTI $83.65/Brent $89.48). Dispersion <10%. Not a repeat of logged $87.13/$92.70. Oil -5.5% vs Dec 3 log.
+- S&P futures: **7,360.75 -0.74%** (05:46 ET); 7,368.25 -0.64% (06:30 ET). Nasdaq 100 futures **-1.90%**; Dow -0.12%. SPY IEX $735.10 mid (13:06 UTC) **-0.53% vs Dec 3 close $739.03** — consistent, tech-led risk-off.
+- VIX: **no dated print found** (Perplexity 402; WebSearch only stale Oct 29 / undated 19.30 = suspect repeat of older log). Last logged 21.72 (Dec 3). Treated unverified; HMM Bull 97.2% → throttle not applied (moot — week cap).
+- Today: **Nov jobs report (BLS) 8:30 ET** (per Zacks Nov 30 "Jobs Week" preview; consensus not retrieved). Next: FOMC Dec 9, CPI Dec 10, PPI Dec 15.
+- Earnings BMO: no confirmed list (WebSearch: Digrin 0 confirmed BMO; Tickzen KNOP TBA, BBW). None held/watched.
+- Catalysts: not retrieved (Perplexity 402; WebSearch returned no Dec 4 2026 coverage).
+- Sector momentum: 5-sess `bars` Nov 25→Dec 3 (operative): **XLK +7.25%, XLI +5.78%, XLE +3.19%**, XLC +3.15%, XLY +2.77%, XLU +2.37%, XLB +1.97%, XLF +0.18%, XLRE +0.11%, XLV -0.60%, XLP -0.66%; SPY +3.11%. Leaders: Tech, Industrials, Energy. Held laggards: HC (XLV), Staples (XLP), Financials (XLF), Materials (XLB) all < SPY. YTD: not refreshed (Perplexity down; Dec 2 read Energy +41.1%, Tech +15.0%, Industrials +9.6%).
+- Held tickers (WebSearch, no Dec 2026-dated items found for any):
+  - **DGX**: nothing new; Dec 3 -2.12% giveback from record high. Intact.
+  - **GS**: nothing dated; FinServ conf Dec 8. Intact.
+  - **HUM**: nothing dated; Dec 10 investor update. Intact.
+  - **RIO**: nothing dated; pre-mkt -1.2% with oil/metals soft (copper -1.8%, gold -1.6% per goldoilprice). 2027 guide Dec 14. Intact.
+  - **RTX**: nothing dated; $0.73 div payable Dec 10 (record Nov 20 — passed). Intact.
+  - **TGT**: nothing dated; Roth Sell call remains dateless, excluded. Intact.
+- Watchlist:
+  - **DD**: Goldman conf fireside (Dec 3 10:10 ET) confirmed by DuPont IR release Nov 25; **no transcript/recap found** → commentary unverified, not a catalyst. Dec 3 close $160.25 **+2.23%** vs Dec 2 $156.76 (bars). Chase base Dec 2 $156.76 → +2.23% < 15%.
+
+### Stall-Breaker
+Stall-breaker: not armed (streak 2 < 3).
+
+### Lessons Check
+- L-052 (top-sector name while Bear/High-Vol or VIX≥25) — trigger inactive (HMM Bull 97.2%; VIX unverified, last 21.72). Logged anyway: top 5-sess sector XLK +7.25% (no name; book full + week cap). Complied.
+- L-051 ([throttle] tag) — no throttle skips. Complied.
+- L-050 (no day-1 fade drops inside 2-session window) — no fade-skipped names on watchlist. Complied.
+- L-049 (Utilities blocked to Dec 4) — block lapses today; re-entry needs XLU 5-sess positive (+2.37% ✓) AND two-source dated catalyst — no Utilities names. L-049 n/a. Review-by today → weekly review. Complied.
+- L-048 (skips vs SPY) — skip check logs SPY reference. Review-by today → weekly review. Complied.
+- L-047 (1 per theme while Bear/High-Vol/VIX≥25) — trigger inactive; no entries possible. Review-by today → weekly review. Complied.
+- Gate rule (Bear/High-Vol/VIX≥25 throttle) — not triggered on HMM; VIX unverified (moot, week cap).
+- Deployment <75% rule → no fully-specified idea; per-name reason: **DD blocked by Week 22 cap 3/3 + 6/6 slots; conf commentary unverified**. ✓
+
+### Yesterday's Skip Check
+Yesterday's skip check (Dec 3 bars close vs Ref; IEX quotes stale/wide → bars used; SPY Nov 25→Dec 3 +3.11%): DD +4.33% (rel +1.2) — skip looks wrong in absolute terms, neutral vs SPY.
+
+### Watchlist Changes
+- KEEP: **DD** (+2.23% conf-day reaction; evaluate Mon Dec 7 if a dated recap/second source surfaces; drop Dec 7 otherwise).
+- DROP/ADD: none (6/6 + week cap 3/3; stall-breaker not armed).
+
+### Trade Ideas
+Week 22: 3/3 used — **no entries/adds possible until Week 23 (Dec 7).** 6/6, 66.55% deployed.
+1. **None executable.** Week-23 prep: DD (needs verified conf recap), RTX/GS/TGT-sized adds toward 75% band (RIO near 20% cap); screen XLK/XLI leaders.
+2. Defensive: DGX tightest cushion 7.7%; jobs print volatility — manage via stops/-7% rule; no pre-emptive exits.
+- No new scoreboard rows (no new names; DD row already on board).
+
+### Risk Factors
+- **Research degraded: Perplexity 402** — catalysts/VIX unverified until credits restored.
+- Jobs report 8:30 ET; Nasdaq futures -1.9% (tech-led selloff); FOMC Dec 9.
+- 5 of 6 holdings outside top-3 5-sess sectors (HC/Staples/Financials/Materials lag SPY).
+- Oil -2.4%, metals soft → RIO (18% weight) pressure.
+- Under-deployment (66.5%) persists — capped by week limit.
+
+### Decision
+**HOLD.** Week cap hit; no gate-eligible actions. ClickUp sent (Perplexity 402 — operational).
