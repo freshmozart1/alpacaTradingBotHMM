@@ -364,3 +364,4 @@ than 10 sessions are pruned.
 | 2026-12-07 | PSX | HOLD — stall-breaker refresh add (Energy, 5-sess #2 XLE +1.99%), Goldman Buy upgrade Dec 2 stale (>2 sessions; base Dec 1 $250.84 → +0.39%); slot-blocked (6/6) | 251.81 | | |
 | 2026-12-07 | MSM | HOLD — stall-breaker refresh add (Industrials, 5-sess #1 XLI +3.11%), William Blair upgrade Dec 1 stale (>2 sessions; base Nov 30 $112.99 → +7.36%); slot-blocked (6/6) | 121.31 | | |
 | 2026-12-07 | SUNB | HOLD — stall-breaker refresh add (Industrials, #1), FQ2 BMO Dec 8 hard-dated (single source), no catalyst yet; slot-blocked (6/6) | 82.00 | | |
+| 2026-12-07 | RTX | HOLD — gate-fail: catalyst (conditional add, #1 sector XLI; no today/2-session-dated catalyst) [no-cat]; skip px $206.11 (Dec 4 close) | 206.11 | | |
