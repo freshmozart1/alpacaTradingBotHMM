@@ -361,3 +361,6 @@ than 10 sessions are pruned.
 | 2026-11-27 | VLGEA | HOLD — stall-breaker refresh add (Staples, loosened floor, ADV ~2.1k), FQ1 BMO ~Dec 1 hard-dated (unconfirmed), no catalyst yet | 39.61 | -16.31% | avoided-loss (rel -19.42 avoided) |
 | 2026-11-30 | RIO | HOLD pre-market — new watchlist add (Materials, leader XLB +5.53% 5-sess), UBS Neutral→Buy Nov 30 (PT cut £73→£70; multi-source); primary market-open hard-check, entry ≤$80 / -7% cut / target ~$92 | 76.55 | +4.81% | n/a — entered Nov 30 |
 | 2026-11-30 | GS | HOLD pre-market — new watchlist add (Financials), UBS Neutral→Buy PT $1,010 Nov 30 (multi-source); secondary market-open hard-check, entry ≤$845 / -7% cut / target ~$972 | 813.10 | +0.67% | n/a — entered Nov 30 |
+| 2026-12-07 | PSX | HOLD — stall-breaker refresh add (Energy, 5-sess #2 XLE +1.99%), Goldman Buy upgrade Dec 2 stale (>2 sessions; base Dec 1 $250.84 → +0.39%); slot-blocked (6/6) | 251.81 | | |
+| 2026-12-07 | MSM | HOLD — stall-breaker refresh add (Industrials, 5-sess #1 XLI +3.11%), William Blair upgrade Dec 1 stale (>2 sessions; base Nov 30 $112.99 → +7.36%); slot-blocked (6/6) | 121.31 | | |
+| 2026-12-07 | SUNB | HOLD — stall-breaker refresh add (Industrials, #1), FQ2 BMO Dec 8 hard-dated (single source), no catalyst yet; slot-blocked (6/6) | 82.00 | | |
