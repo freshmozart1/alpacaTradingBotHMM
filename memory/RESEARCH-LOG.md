@@ -6483,3 +6483,8 @@ Week 23: 0/3 used. 6/6 — new names slot-blocked; no rotation exits absent a se
 
 ### Decision
 **HOLD.** No gate-clearing add for held names; SUNB (only today-dated two-source catalyst) slot-blocked. ClickUp sent (Perplexity 401 — operational).
+
+### 2026-12-08 — Midday Addendum
+- HUM -2.6% intraday ($416.40) — WebSearch: no HUM/managed-care news dated Dec 8 (latest HUM-specific drop Nov 18, -13%). Treat as drift ahead of Dec 10 investor update. Thesis intact.
+- GS -0.7% day, -4.50% open P&L — ~2.6% above -7% cut ($775.11). Watch into close.
+- Perplexity still HTTP 401 (already alerted) — WebSearch fallback.

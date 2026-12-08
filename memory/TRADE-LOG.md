@@ -3868,3 +3868,21 @@ No trades. Week 23: 0/3 used. No ClickUp (no trade).
 **Buy gate:** SUNB (catalyst FQ2 beat/raise Dec 8, two-source) → **slot-blocked: positions 6→7 fails ≤6**; quote stale/wide ($75.67/$92.27, Dec 7 print) — reaction unverified. Open scoreboard row exists (Dec 7) → no new row. TSN/ELAN/EW slot-blocked (single-source; EW 3rd-HC concentration) — open rows exist. No adds: no dated catalyst on held names.
 
 No trades. Week 23: 0/3 used. No ClickUp (no trade).
+
+### Dec 8 — Midday Scan (Day 111, Tuesday)
+
+**Run:** fired 16:07 UTC.
+
+**L-055 fill reconcile:** `orders closed` — no Dec 8 fills/orders (latest RIO Dec 1); matches TRADE-LOG (market-open HOLD). No backfill.
+
+**STEP 3 (cut losers):** None ≤ -7% (min GS -4.50%). No cuts.
+
+**STEP 4 (tighten trails):** All <+15% (max DGX +11.81%) — no change.
+
+**STEP 5 (thesis check):** DGX $271.54 +11.81% (+0.33% day), GS $795.97 -4.50% (-0.69% day; XLF laggard, no stock news; -7% cut $775.11 ~2.6% away), HUM $416.395 +2.60% (-2.61% day; WebSearch: no news dated today — last HUM-specific drop Nov 18; Dec 10 investor update pending), RIO $79.575 +2.70% (-0.43% day), RTX $202.55 +4.76% (-0.30% day), TGT $177.595 +5.29% (-0.62% day) — theses intact → no cuts.
+
+**STEP 6 (research):** HUM -2.6% only notable move → WebSearch (Perplexity 401, known/alerted). No catalyst found. RESEARCH-LOG addendum appended.
+
+**STEP 7 (verify):** `positions`: DGX 35, GS 11, HUM 22, RIO 224, RTX 47, TGT 55. `orders`: 7 GTC trails status new — GS 263e2db5 $773.262/HWM $859.18; RIO df290163 (114) $72.72/HWM $80.80; RIO 6588c09a (110) $72.72/HWM $80.80; HUM a28fe058 $397.089/HWM $441.21; TGT 7d9b79c5 $162.774/HWM $180.86; DGX 30c44a67 $247.392/HWM $274.88; RTX 313ded6c $188.793/HWM $209.77. Equity $97,377.30 | Cash $32,837.81 (33.7%) | ~66.3% deployed (below 75-85% band). 6/6. Week 23: 0/3 used. Stop cushions: GS ~2.9% (tightest; cut level $775.11 ~2.6%), HUM ~4.6%, RTX ~6.8%, TGT ~8.3%, RIO ~8.6%, DGX ~8.9%.
+
+**STEP 8 (notify):** No midday trade action → no ClickUp.
