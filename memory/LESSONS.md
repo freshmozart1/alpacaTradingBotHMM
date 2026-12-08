@@ -365,3 +365,6 @@ than 10 sessions are pruned.
 | 2026-12-07 | MSM | HOLD — stall-breaker refresh add (Industrials, 5-sess #1 XLI +3.11%), William Blair upgrade Dec 1 stale (>2 sessions; base Nov 30 $112.99 → +7.36%); slot-blocked (6/6) | 121.31 | | |
 | 2026-12-07 | SUNB | HOLD — stall-breaker refresh add (Industrials, #1), FQ2 BMO Dec 8 hard-dated (single source), no catalyst yet; slot-blocked (6/6) | 82.00 | | |
 | 2026-12-07 | RTX | HOLD — gate-fail: catalyst (conditional add, #1 sector XLI; no today/2-session-dated catalyst) [no-cat]; skip px $206.11 (Dec 4 close) | 206.11 | | |
+| 2026-12-08 | TSN | HOLD — stall-breaker refresh add (Staples, 5-sess #2 XLP +1.35%), StoneX initiated Buy Dec 8 (single source); slot-blocked (6/6) | 63.99 | | |
+| 2026-12-08 | ELAN | HOLD — stall-breaker refresh add (HC, #4 XLV +1.12%), Morgan Stanley EW→OW Dec 8 (single source); slot-blocked (6/6) | 28.02 | | |
+| 2026-12-08 | EW | HOLD — stall-breaker refresh add (HC, #4), Canaccord Hold→Buy Dec 7 (single source; base Dec 4 $107.67 → +0.18%); 3rd-HC concentration + slot-blocked | 107.86 | | |
