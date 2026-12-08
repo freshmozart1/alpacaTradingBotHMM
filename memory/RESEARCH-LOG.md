@@ -6408,3 +6408,78 @@ Week 23: 0/3 used. 6/6 — new names slot-blocked; adds only.
 
 ### Decision
 **HOLD.** No gate-clearing catalyst for any add or candidate; new names slot-blocked. ClickUp sent (Perplexity 401 + market-open misses — operational).
+
+## 2026-12-08 — Pre-market Research
+
+On-time run (fired ~13:05 UTC). Data 13:05-13:30 UTC. Day 111, Tuesday — **Week 23: 0/3 used.**
+
+### Account
+- Equity: $98,017.56 | last_equity $97,812.13 | Cash: $32,837.81 (33.50%) | Buying power: $313,854.54 (margin) | `balance_asof` 2026-12-07 ✓.
+- Position MV: $65,179.75 — **66.50% deployed (below 75-85% band)**. **6/6, 0 open slots.** No-trade streak 4.
+- Daytrade count: not returned; no day trades.
+- 7 GTC 10% trails, status new: GS 263e2db5 $773.262/HWM $859.18; RIO df290163 (114) + 6588c09a (110) $72.72/HWM $80.80; HUM a28fe058 $397.089/HWM $441.21; TGT 7d9b79c5 $162.774/HWM $180.86; DGX 30c44a67 $247.392/HWM $274.88; RTX 313ded6c $188.793/HWM $209.77. Expiries Jan 15-Mar 1 2027 — none within 5 sessions.
+- Held (Alpaca marks): DGX $270.64 +11.43% (8.6% to stop); **GS $808.41 -3.00% (4.3% to stop — tightest; 4.1% above -7% cut $775.11)**; HUM $425.60 +4.87% (6.7%); RIO $80.64 +4.08% (9.8%); RTX $203.54 +5.28% (7.2%); TGT $178.58 +5.87% (8.9%). None at -7%. No tighten triggers (<+15%).
+- Exposure: HC 19.21% (DGX 9.66% + HUM 9.55%); Materials 18.43% (RIO); Staples 10.02% (TGT); A&D 9.76% (RTX); Financials 9.07% (GS).
+- Operational: `git log origin/main` Dec 7 — pre-market 2c5fb9a, market-open ecdcc9a, midday da5f608, EOD 3fcf461 ✓ all four. No alert.
+
+### Market Context
+- **Perplexity DOWN: HTTP 401 (exit 22) on query 1** (3rd session). All queries via **WebSearch fallback**. ClickUp alert sent.
+- Market regime (HMM, SPY 2y daily): **Bull, confidence 87.1%**, 9 days in regime, 499 obs. Advisory only.
+- Mon Dec 7: SPY bars $721.09 **-0.97%**; tech-led losses (NVDA, TSLA) — 2nd straight tech selloff.
+- S&P futures **+0.4% to +0.55%**, Nasdaq 100 +0.7% to +0.9%, Dow +0.1% to +0.3% (Yahoo live 4:48 PT; Eurasia Business News) — chip rebound pre-FOMC. SPY IEX $724.02 mid (13:06 UTC) +0.41% vs $721.09 — consistent.
+- VIX: no Dec 7 close found; Dec VIX futures **21.70** (Saxo 05:00 CET). Not an exact repeat of logged 21.67. <25 → throttle not triggered.
+- Oil: **Brent $89.34 -0.61%** (Yahoo live); no WTI print found. USO bars Dec 7 $135.49 -2.23% d / -1.43% 5-sess (operative).
+- Calendar: **FOMC Wed Dec 9 (25bp hike expected)**, CPI Thu Dec 10, PPI Dec 15. Earnings BMO today: **SUNB (reported, beat/raise)**, AZO (confirmed BMO, est $36.06). CIEN Dec 10; AVGO/COST/ADBE this week. None held.
+- Sector momentum 5-sess `bars` Nov 30→Dec 7 (operative): **1 XLU +1.42%, 2 XLP +1.35%, 3 XLRE +1.14%**, 4 XLV +1.12%, 5 XLC +0.61%, 6 XLE +0.50%, 7 XLI +0.01%, 8 XLB -0.21%, 9 XLF -1.01%, 10 XLY -2.41%, 11 XLK -2.78%; SPY -1.51%. **Defensive rotation.** Held: TGT #2 (Staples); DGX/HUM #4 (HC); RTX #7; RIO #8; GS #9.
+- Held tickers (WebSearch + dailytradealert Dec 7/Dec 8 rating lists — **no downgrades for any held name**; no Dec 2026-dated news found):
+  - **DGX**: nothing dated. Intact.
+  - **GS**: nothing dated; GS US FinServ conf appearance not confirmed (no IR notice found). XLF #9. Intact; watch -7% cut $775.11.
+  - **HUM**: nothing dated; Dec 10 investor update. Intact.
+  - **RIO**: nothing dated; 2027 guide Dec 14. Intact.
+  - **RTX**: nothing dated. Intact.
+  - **TGT**: nothing dated. Staples #2 tailwind. Intact.
+- Watchlist:
+  - **SUNB** (Sunbelt Rentals, Industrials #7): **FQ2 FY27 reported today Dec 8 BMO — record Q2, rev +12.8% to $3,341M, adj EPS $1.42, FY27 adj EBITDA guide raised to $5.15-5.27B from $4.92-5.12B.** Two-source today-dated: company IR/SEC 8-K + AP snapshot (WTOP/CTPost). Caveat: H1 FCF -85%, leverage 1.8x (third-party). Chase base Dec 7 $80.595; pre-mkt reaction **unverified** (IEX quote stale/wide $75.67/$92.27). **Slot-blocked (6/6).**
+  - **PSX**: no Dec 7-8 news; Goldman Buy Dec 2 now 4 sessions old. Stale.
+  - **MSM**: no Dec news; next earnings Jan 6 2027. William Blair Dec 1 now 5 sessions old. Stale.
+
+### Stall-Breaker
+Stall-breaker: **FIRED** (streak 4 ≥ 3). Dropped PSX, MSM; added TSN, ELAN, EW. Screens: "consumer staples stock upgrade Dec 7/8", "utility stock upgrade analyst Dec 7", dailytradealert upgrade lists Dec 7 + Dec 8.
+- **TSN** (Staples, #2 XLP +1.35%): StoneX initiated Buy **Dec 8** (dailytradealert; single source). Dec 7 close $63.99. ADV ~100k. Slot-blocked.
+- **ELAN** (HC, #4 XLV +1.12%): Morgan Stanley EW→OW **Dec 8** (dailytradealert; single source). Dec 7 close $28.02. Slot-blocked.
+- **EW** (HC, #4): Canaccord Hold→Buy **Dec 7** (dailytradealert; single source). Chase base Dec 4 $107.67 → Dec 7 $107.86 = **+0.18%** (<15%). Needs 2nd source for window. Slot-blocked. Note: 3rd HC name — any entry = concentration skip (DGX+HUM already 2 HC).
+- Utilities (#1) leg: only HE (Jefferies Underperform→Hold Dec 8 — not a bullish catalyst; $7.55, falling). **Utilities leg empty 2nd consecutive cycle (Dec 7, Dec 8) → next refresh loosens liquidity/market-cap floor for that leg.** Utilities re-entry also needs two-source dated catalyst (XLU 5-sess +1.42% ✓).
+
+### Lessons Check
+- L-055 (missed-run tally / midday fill reconcile) — EOD/midday directive; pre-market confirmed all 4 Dec 7 commits. Complied.
+- L-054 (sector rank per candidate) — ranks logged: TSN #2, ELAN/EW #4, SUNB #7. Complied.
+- L-053 (size 12-15% while <75%) — gap math: 80% × $98,017.56 = $78,414.05 − $65,179.75 = **$13,234.30 gap (~13.5%)**; no slot to deploy into. Complied.
+- L-052 (top-sector name in Bear/High-Vol/VIX≥25) — inactive (HMM Bull 87.1%, VIX ~21.7). Logged anyway: top sector XLU +1.42% → no qualifying name (HE excluded). Complied.
+- L-051 ([throttle] tag) — no throttle skips. Complied.
+- L-050 (no day-1 fade drop in 2-session window) — no fade-skipped names; SUNB kept. Complied.
+- Gate (Bear/High-Vol/VIX≥25 throttle + 1-per-theme) — not triggered.
+- Deployment <75% rule → fully-specified idea: SUNB (below) — **slot-blocked**; per-name reasons: TSN/ELAN single-source + slot-blocked; EW single-source, 3rd-HC concentration skip, slot-blocked; adds to held names — no today/2-session-dated catalyst for any holding.
+
+### Yesterday's Skip Check
+Yesterday's skip check (Dec 7 bars close vs Ref; IEX quotes stale/wide → bars used; SPY Dec 4→Dec 7 -0.97%): PSX -0.65%, MSM -3.12%, SUNB -1.71%, RTX -1.45% — skips look right so far (all ≤ SPY-ish; MSM worst).
+
+### Watchlist Changes
+- KEEP: **SUNB** (today-dated beat/raise).
+- DROP: **PSX, MSM** (stale catalysts, no fresh news). Rows stay open for scoring.
+- ADD: **TSN, ELAN, EW** (scoreboard rows added).
+
+### Trade Ideas
+Week 23: 0/3 used. 6/6 — new names slot-blocked; no rotation exits absent a sell-side rule.
+1. **SUNB (slot-blocked)** — catalyst: FQ2 beat + FY27 EBITDA guide raise Dec 8 (two-source). Entry ≤$88 (≤+9% vs $80.595 base; skip if reaction ≥15% = $92.68), size 12-13% (~$12,500 → ~142 sh @ $88), stop 10% trail GTC, -7% cut, target +15% (~$101). Industrials post-fill ~12.8% (<40%), sector count 1. Blocked only by 6/6 → HOLD.
+2. **Watch GS** — 4.1% above -7% cut ($775.11), XLF #9; FOMC hike risk for financials ambiguous. Cut same session if ≤-7%.
+3. Defensive: book tilts into leading defensives (TGT #2, DGX/HUM #4) — favorable vs tech selloff.
+
+### Risk Factors
+- **Research degraded: Perplexity 401 (3rd session)** — catalysts sourced from WebSearch only.
+- FOMC Wed (25bp hike expected) + CPI Thu; recession signal (NFP -6k) vs hike.
+- Tech selloff 2 days (XLK -2.78% 5-sess); rebound futures may fade.
+- GS tightest cushion 4.3%; HUM 6.7% to stop ahead of Dec 10 investor update.
+- Under-deployment 66.5% persists; 6/6 slots limit to adds.
+
+### Decision
+**HOLD.** No gate-clearing add for held names; SUNB (only today-dated two-source catalyst) slot-blocked. ClickUp sent (Perplexity 401 — operational).
