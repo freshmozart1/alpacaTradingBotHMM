@@ -3912,3 +3912,21 @@ No trades. Week 23: 0/3 used. No ClickUp (no trade).
 **Buy gate:** SUNB (catalyst FQ2 beat/raise Dec 8, two-source) → **slot-blocked: positions 6→7 fails ≤6**; quote stale/wide ($78.97/$87.64, Dec 8 print). Open scoreboard row exists (Dec 7) → no new row. TSN/ELAN/EW/COO/CLX/CPB slot-blocked (open rows exist). No adds: no dated catalyst on held names.
 
 No trades. Week 23: 0/3 used. No ClickUp (no trade).
+
+### Dec 9 — Midday Scan (Day 112, Wednesday)
+
+**Run:** fired 16:07 UTC.
+
+**L-055 fill reconcile:** `orders closed` — no Dec 9 fills/orders (latest RIO Dec 1); matches TRADE-LOG (market-open HOLD). No backfill.
+
+**STEP 3 (cut losers):** None ≤ -7% (min GS -2.03%). No cuts.
+
+**STEP 4 (tighten trails):** All <+15% (max DGX +11.73%) — no change.
+
+**STEP 5 (thesis check):** DGX $271.36 +11.73% (-0.10% day), GS $816.56 -2.03% (+1.28% day; recovering pre-FOMC), HUM $424.27 +4.54% (+0.76% day; Dec 10 investor update pending), RIO $80.93 +4.45% (+1.10% day; new HWM $81.50), RTX $204.20 +5.62% (+0.30% day), TGT $172.48 +2.25% (-0.69% day) — no sharp moves, theses intact → no cuts.
+
+**STEP 6 (research):** No position moving sharply (max |day| 1.28%) → skipped; no RESEARCH-LOG addendum.
+
+**STEP 7 (verify):** `positions`: DGX 35, GS 11, HUM 22, RIO 224, RTX 47, TGT 55. `orders`: 7 GTC trails status new — GS 263e2db5 $773.262/HWM $859.18; RIO df290163 (114) $73.35/HWM $81.50; RIO 6588c09a (110) $73.35/HWM $81.50; HUM a28fe058 $397.089/HWM $441.21; TGT 7d9b79c5 $162.774/HWM $180.86; DGX 30c44a67 $247.392/HWM $274.88; RTX 313ded6c $188.793/HWM $209.77. Trail ratchet: RIO stop $72.72→$73.35. Equity $97,863.55 | Cash $32,837.81 (33.6%) | ~66.4% deployed (below 75-85% band). 6/6. Week 23: 0/3 used. Stop cushions: GS ~5.3% (cut level $775.11 ~5.1%), TGT ~5.6%, HUM ~6.4%, RTX ~7.5%, DGX ~8.8%, RIO ~9.4%.
+
+**STEP 8 (notify):** No midday trade action → no ClickUp.
