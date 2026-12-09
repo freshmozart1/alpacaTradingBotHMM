@@ -3930,3 +3930,17 @@ No trades. Week 23: 0/3 used. No ClickUp (no trade).
 **STEP 7 (verify):** `positions`: DGX 35, GS 11, HUM 22, RIO 224, RTX 47, TGT 55. `orders`: 7 GTC trails status new — GS 263e2db5 $773.262/HWM $859.18; RIO df290163 (114) $73.35/HWM $81.50; RIO 6588c09a (110) $73.35/HWM $81.50; HUM a28fe058 $397.089/HWM $441.21; TGT 7d9b79c5 $162.774/HWM $180.86; DGX 30c44a67 $247.392/HWM $274.88; RTX 313ded6c $188.793/HWM $209.77. Trail ratchet: RIO stop $72.72→$73.35. Equity $97,863.55 | Cash $32,837.81 (33.6%) | ~66.4% deployed (below 75-85% band). 6/6. Week 23: 0/3 used. Stop cushions: GS ~5.3% (cut level $775.11 ~5.1%), TGT ~5.6%, HUM ~6.4%, RTX ~7.5%, DGX ~8.8%, RIO ~9.4%.
 
 **STEP 8 (notify):** No midday trade action → no ClickUp.
+
+### Dec 9 — EOD Snapshot (Day 112, Wednesday)
+**Portfolio:** $97,579.33 | **Cash:** $32,837.81 (33.65%) | **Day P&L:** +$62.74 (+0.06%) | **Phase P&L:** -$2,420.67 (-2.42%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| DGX | 35 | $242.87 | $269.40 | -0.82% | +$928.55 (+10.92%) | $247.392 (10% trail, GTC 30c44a67, HWM $274.88) |
+| GS | 11 | $833.45 | $810.65 | +0.55% | -$250.80 (-2.74%) | $773.262 (10% trail, GTC 263e2db5, HWM $859.18) |
+| HUM | 22 | $405.83 | $423.92 | +0.68% | +$397.98 (+4.46%) | $397.089 (10% trail, GTC a28fe058, HWM $441.21) |
+| RIO | 224 | $77.4812 | $80.55 | +0.62% | +$687.42 (+3.96%) | $73.35 (114 sh, GTC df290163, HWM $81.50) + $73.35 (110 sh, GTC 6588c09a, HWM $81.50) |
+| RTX | 47 | $193.34 | $205.35 | +0.86% | +$564.47 (+6.21%) | $188.793 (10% trail, GTC 313ded6c, HWM $209.77) |
+| TGT | 55 | $168.678 | $170.445 | -1.86% | +$97.19 (+1.05%) | $162.774 (10% trail, GTC 7d9b79c5, HWM $180.86) |
+
+**Notes:** 6th consecutive no-trade day (market-open HOLD — SUNB slot-blocked 6/6). Week 23: 0/3 new trades. Flat day: TGT -1.86% laggard (2nd straight down day; +1.05%, stop cushion ~4.5% — now tightest), DGX -0.82%; RTX +0.86%, HUM +0.68%, RIO +0.62% (new HWM $81.50, trail ratcheted $72.72→$73.35), GS +0.55% (-2.74%, -7% cut $775.11 ~4.4% away). Day P&L vs Dec 8 logged EOD $97,516.59 (Alpaca last_equity $97,528.47; $11.88 drift — logged value used; marks 20:13 UTC, pre-close). Phase P&L -$2,420.67 (-2.42%) vs $100,000 start. 6 positions, 66.35% deployed / 33.65% cash — **below 75-85% band**; 6/6, 0 open slots. Sector: HC 19.22% (DGX 9.66% + HUM 9.56%), Materials 18.49% (RIO), A&D 9.89% (RTX), Staples 9.61% (TGT), Financials 9.14% (GS); Utilities blocked. All <+15% → no trail tightening (DGX +10.92% closest). No position at -7% cut. Stop cushions: TGT ~4.5% (tightest), GS ~4.6%, HUM ~6.3%, RTX ~8.1%, DGX ~8.2%, RIO ~8.9%. 7 GTC stops resting (RIO split 114+110). L-046: pre-market d02ed41, market-open 66f305e, midday 9c399e7 on origin ✓. Next: HUM Dec 10 investor update; FOMC; watch TGT stop cushion + GS vs -7% cut ($775.11); 6/6 — entries need rotation/cut first.
