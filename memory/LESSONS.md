@@ -368,3 +368,6 @@ than 10 sessions are pruned.
 | 2026-12-08 | TSN | HOLD — stall-breaker refresh add (Staples, 5-sess #2 XLP +1.35%), StoneX initiated Buy Dec 8 (single source); slot-blocked (6/6) | 63.99 | | |
 | 2026-12-08 | ELAN | HOLD — stall-breaker refresh add (HC, #4 XLV +1.12%), Morgan Stanley EW→OW Dec 8 (single source); slot-blocked (6/6) | 28.02 | | |
 | 2026-12-08 | EW | HOLD — stall-breaker refresh add (HC, #4), Canaccord Hold→Buy Dec 7 (single source; base Dec 4 $107.67 → +0.18%); 3rd-HC concentration + slot-blocked | 107.86 | | |
+| 2026-12-09 | COO | HOLD — stall-breaker refresh add (HC, 5-sess #1 XLV +2.36%), Citi Neutral→Buy Dec 9 (single source, unconfirmed); 3rd-HC concentration + slot-blocked (6/6) | 59.925 | | |
+| 2026-12-09 | CLX | HOLD — stall-breaker refresh add (Staples, #2 XLP +1.63%), Barclays UW→EW Dec 9 (single source; non-bullish de-rating removal); slot-blocked (6/6) | 113.44 | | |
+| 2026-12-09 | CPB | HOLD — stall-breaker refresh add (Staples, #2) [no-cat], FQ1 BMO Dec 9 hard-dated (unconfirmed), no catalyst yet; slot-blocked (6/6) | 22.80 | | |
