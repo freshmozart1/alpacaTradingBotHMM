@@ -3978,3 +3978,16 @@ No trades. Week 23: 0/3 used. No ClickUp (no trade).
 **STEP 8 (notify):** ClickUp sent (TGT exit).
 
 Next: market-open Dec 11 — slot open; VMRK (L-054 #1) then AA, re-validate catalysts (Dec 10-dated, 2-session window) + gap ~$22.6k to 80%.
+
+### Dec 10 — EOD Snapshot (Day 113, Thursday)
+**Portfolio:** $96,681.54 | **Cash:** $41,983.21 (43.42%) | **Day P&L:** -$897.79 (-0.92%) | **Phase P&L:** -$3,318.46 (-3.32%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| DGX | 35 | $242.87 | $264.47 | -2.02% | +$756.00 (+8.89%) | $247.392 (10% trail, GTC 30c44a67, HWM $274.88) |
+| GS | 11 | $833.45 | $797.735 | -2.26% | -$392.87 (-4.29%) | $773.262 (10% trail, GTC 263e2db5, HWM $859.18) |
+| HUM | 22 | $405.83 | $430.47 | +1.53% | +$542.08 (+6.07%) | $397.089 (10% trail, GTC a28fe058, HWM $441.21) |
+| RIO | 224 | $77.4812 | $78.52 | -3.54% | +$232.70 (+1.34%) | $73.35 (114 sh, GTC df290163, HWM $81.50) + $73.35 (110 sh, GTC 6588c09a, HWM $81.50) |
+| RTX | 47 | $193.34 | $204.425 | -0.58% | +$521.00 (+5.73%) | $188.793 (10% trail, GTC 313ded6c, HWM $209.77) |
+
+**Notes:** Streak reset — trade(s) placed today (TGT thesis-break exit, sell only; 0 new buys). Week 23: 0/3 new trades. TGT sold 55 @ $166.28 midday (realized -$131.89, -1.42%; Goldman Sell PT $138, XLP #5) — Staples 1st failed trade. Down day: RIO -3.54% (metals softness), GS -2.26% (-4.29%; -7% cut $775.11 now ~2.8% away), DGX -2.02%, RTX -0.58%; HUM +1.53% post investor update. Day P&L vs Dec 9 logged EOD $97,579.33 (Alpaca last_equity $97,936.06; $356.73 drift — logged value used; marks 20:14 UTC, pre-close). Phase P&L -$3,318.46 (-3.32%) vs $100,000 start. 5 positions, 56.58% deployed / 43.42% cash — **below 75-85% band**; 5/6, 1 slot open. Sector: HC 19.37% (DGX 9.57% + HUM 9.80%), Materials 18.19% (RIO), A&D 9.94% (RTX), Financials 9.08% (GS); Staples exited; Utilities blocked. All <+15% → no trail tightening. No position at -7% cut. No trail ratchets today. Stop cushions: GS ~3.1% (tightest; -7% cut binds first), DGX ~6.5%, RIO ~6.6%, RTX ~7.6%, HUM ~7.8%. 6 GTC stops resting (RIO split 114+110). L-046: pre-market b8eaffe, market-open 8f66124, midday f29c2a7 on origin ✓. Next: Dec 11 market-open — 1 slot open, VMRK (L-054 #1) then AA, re-validate Dec 10 catalysts; gap ~$22.4k to 80%; watch GS vs -7% cut ($775.11).
