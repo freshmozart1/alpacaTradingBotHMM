@@ -371,3 +371,6 @@ than 10 sessions are pruned.
 | 2026-12-09 | COO | HOLD — stall-breaker refresh add (HC, 5-sess #1 XLV +2.36%), Citi Neutral→Buy Dec 9 (single source, unconfirmed); 3rd-HC concentration + slot-blocked (6/6) | 59.925 | | |
 | 2026-12-09 | CLX | HOLD — stall-breaker refresh add (Staples, #2 XLP +1.63%), Barclays UW→EW Dec 9 (single source; non-bullish de-rating removal); slot-blocked (6/6) | 113.44 | | |
 | 2026-12-09 | CPB | HOLD — stall-breaker refresh add (Staples, #2) [no-cat], FQ1 BMO Dec 9 hard-dated (unconfirmed), no catalyst yet; slot-blocked (6/6) | 22.80 | | |
+| 2026-12-10 | VMRK | HOLD — stall-breaker refresh add (Real Estate, 5-sess #1 XLRE +0.91%), Deutsche Bank Hold→Buy Dec 10 (single source); slot-blocked (6/6) unless TGT exit frees slot; entry ≤$69 / -7% cut / target ~$79 | 65.51 | | |
+| 2026-12-10 | VSNT | HOLD — stall-breaker refresh add (Comm Svcs, #2 XLC +0.72%), StoneX initiated Buy Dec 10 (single source); slot-blocked (6/6) | 35.79 | | |
+| 2026-12-10 | AA | HOLD — stall-breaker refresh add (Materials, #3 XLB +0.45%), Morgan Stanley EW→OW Dec 10; metals theme cap w/ RIO → max ~6.3%; slot-blocked (6/6) unless TGT exit frees slot | 36.50 | | |
