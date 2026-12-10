@@ -3958,3 +3958,23 @@ No trades. Week 23: 0/3 used. No ClickUp (no trade).
 **Buy gate:** VMRK (DB Hold→Buy Dec 10, single source) → **slot-blocked: positions 6→7 fails ≤6** (TGT not exited). AA (MS EW→OW Dec 10) → slot-blocked, same. SUNB (two-source, (b) pass) → slot-blocked. VSNT/TSN/ELAN/COO/CLX slot-blocked. Open scoreboard rows exist for all → no new rows. No adds: no dated catalyst on held names (HUM investor update 8:00 ET — event, not reviewed pre-open).
 
 No trades. Week 23: 0/3 used. No ClickUp (no trade).
+
+### Dec 10 — Midday Scan (Day 113, Thursday)
+
+**Run:** fired 16:07 UTC (11:07 ET, market open).
+
+**STEP 3 (cut losers):** None ≤ -7% (min GS -3.77%). No -7% cuts.
+
+**STEP 4 (tighten trails):** All <+15% (max DGX +9.62%) — no change.
+
+**STEP 5 (thesis check):**
+- **TGT — THESIS-BREAK EXIT.** Market-open deferred rule: stop not filled and TGT $166.45 < $171.81 prior close (-3.10% day) ~1.5h post-open → Goldman Neutral→Sell PT $138 (Dec 10, multi-source) = 2nd Sell in 8 days; XLP #2→#5. Canceled GTC trail 7d9b79c5 (confirmed absent from `orders`), market-sold 55 (order ca56ad9d) **filled 16:08:10 UTC @ $166.28**. Entry $168.678 → **realized P&L -$131.89 (-1.42%)**. "thesis-break exit per market-open plan." **Staples: 1st failed trade.**
+- DGX $266.24 +9.62% (-1.36% day), GS $801.49 -3.84% (-1.80% day; cut $775.11 ~3.3% away), HUM $431.51 +6.33% (+1.77% day; post investor update), RIO $79.45 +2.54% (-2.40% day; metals softness, no news), RTX $204.03 +5.53% (-0.77% day) — no thesis breaks → hold.
+
+**STEP 6 (research):** No position moving sharply ex-TGT (known cause) → skipped; no RESEARCH-LOG addendum.
+
+**STEP 7 (verify):** `positions`: DGX 35, GS 11, HUM 22, RIO 224, RTX 47 — TGT gone ✓. `orders`: 6 GTC trails status new — GS 263e2db5 $773.262/HWM $859.18; RIO df290163 (114) + 6588c09a (110) $73.35/HWM $81.50; HUM a28fe058 $397.089/HWM $441.21; DGX 30c44a67 $247.392/HWM $274.88; RTX 313ded6c $188.793/HWM $209.77. Equity $96,997.43 | Cash $41,983.21 (43.3%) | ~56.7% deployed (below 75-85% band). **5/6, 1 slot open.** Week 23: 0/3 new trades used. Stop cushions: GS ~3.5% (tightest; -7% cut binds first), DGX ~7.1%, RTX ~7.5%, RIO ~7.7%, HUM ~8.0%.
+
+**STEP 8 (notify):** ClickUp sent (TGT exit).
+
+Next: market-open Dec 11 — slot open; VMRK (L-054 #1) then AA, re-validate catalysts (Dec 10-dated, 2-session window) + gap ~$22.6k to 80%.
