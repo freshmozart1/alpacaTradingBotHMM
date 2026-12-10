@@ -6564,3 +6564,79 @@ Week 23: 0/3 used. 6/6 — new names slot-blocked; no rotation exits absent a se
 
 ### Decision
 **HOLD.** No gate-clearing add for held names; SUNB (only two-source dated catalyst) slot-blocked. ClickUp sent (Perplexity 401 — operational).
+
+## 2026-12-10 — Pre-market Research
+
+On-time run. Day 113, Thursday — **Week 23: 0/3 used.** CPI day (8:30 ET); HUM investor update 8:00 ET.
+
+### Account
+- Equity: $97,374.83 | last_equity $97,936.06 | Cash: $32,837.81 (33.72%) | Buying power: $312,054.90 (margin) | `balance_asof` 2026-12-09 ✓.
+- Position MV: $64,537.02 — **66.28% deployed (below 75-85% band)**. **6/6, 0 open slots.** No-trade streak 6.
+- Daytrade count: not returned; no day trades.
+- 7 GTC 10% trails, status new: GS 263e2db5 $773.262/HWM $859.18; RIO df290163 (114) + 6588c09a (110) $73.35/HWM $81.50; HUM a28fe058 $397.089/HWM $441.21; TGT 7d9b79c5 $162.774/HWM $180.86; DGX 30c44a67 $247.392/HWM $274.88; RTX 313ded6c $188.793/HWM $209.77. Expiries Jan 15-Mar 1 2027 — none within 5 sessions.
+- Held (Alpaca marks): DGX $269.91 +11.13% (9.1% to stop); GS $810.01 -2.81% (4.8%; 4.5% above -7% cut $775.11); HUM $421.60 +3.89% (6.2%); RIO $81.04 +4.59% (10.5%); RTX $205.95 +6.52% (9.1%); **TGT $164.95 -2.21% (-3.97% vs $171.77 lastday) — 1.3% above stop $162.774** (-7% cut $156.87). None at -7%. No tighten triggers (<+15%).
+- Exposure: HC 19.23% (DGX 9.70% + HUM 9.53%); Materials 18.64% (RIO); A&D 9.94% (RTX); Staples 9.32% (TGT); Financials 9.15% (GS).
+- Operational: `git log origin/main` Dec 9 — pre-market d02ed41, market-open 66f305e, midday 9c399e7, EOD f44df4e ✓ all four. No alert.
+
+### Market Context
+- **Perplexity DOWN: HTTP 401** (5th session). All queries via **WebSearch fallback**.
+- Market regime (HMM, SPY 2y daily): **Bull, confidence 97.5%**, 11 days in regime, 500 obs. Advisory only.
+- **Fed Dec 9: +25bp to 4.00-4.25%** (unanimous); dot plot ≥2 more hikes 2027; Warsh firm on 2%. S&P ~flat close (SPY bars $724.61 +0.01%).
+- Futures/pre-mkt: **SPY -0.6%, QQQ -0.8%** (unusualwhales premarket brief). Alpaca IEX quotes stale (Dec 9 21:00 prints) → no live cross-check.
+- VIX: **~20.7** post-Fed (single source; not a repeat of logged ~21.7). <25.
+- Oil: **no Dec 10 WTI/Brent print found** (WebSearch). USO bars Dec 9 $137.20 flat d, -5.69% 5-sess. Not used in gate.
+- Calendar: **CPI Nov 8:30 ET** — consensus headline ~-0.1% m/m (~3.7% y/y?), core +0.2-0.3% m/m (sources disagree). PPI Dec 15. HUM virtual investor update 8:00 ET (held). Earnings: CIEN BMO (-5.2% pre), BIRK/LULU per MarketBeat (unconfirmed timing); AMC COST. Overnight: ADBE -5.6% pre (Bernstein → Mkt Perform), AVGO +1.7-2.4% pre. None held.
+- Sector momentum 5-sess `bars` Dec 2→Dec 9 (operative): **1 XLRE +0.91%, 2 XLC +0.72%, 3 XLB +0.45%**, 4 XLV -0.01%, 5 XLP -0.32%, 6 XLE -1.30%, 7 XLI -1.36%, 8 XLF -1.75%, 9 XLU -1.77%, 10 XLK -1.98%, 11 XLY -3.78%; SPY -1.93%. **Defensive leadership faded (HC #1→#4, Staples #2→#5).** Held: RIO #3; DGX/HUM #4; TGT #5; RTX #7; GS #8.
+- Held tickers (WebSearch):
+  - **TGT**: **Goldman Neutral→Sell, PT $168→$138, dated Dec 10** — multi-source (Investing.com, TipRanks/Fly, MarketBeat 2026-12-10, dailytradealert). Reasons: FY27 labor/marketing costs, $5-6B capex depreciation, lapping tax-refund boost, soft apparel/home. **2nd Sell in 8 days** (Roth Dec 2). Pre-mkt -2.5% to -4%. **Thesis weakened → market-open thesis-break review; stop likely tagged at open.**
+  - **HUM**: investor update today 8:00 ET (company-confirmed). Event risk both ways.
+  - **DGX, GS, RIO, RTX**: no Dec 9/10-dated news found. Intact.
+- Watchlist (WebSearch + dailytradealert Dec 10 list):
+  - **SUNB** (XLI #7): no new news. Catalyst Dec 8 (two-source) — **last window day**. Chase: base Dec 7 $80.595 → Dec 9 close $85.25 = **+5.78%** (<15%). L-050 criterion (b) **pass** (85.25 > 80.595). Slot-blocked.
+  - **TSN** (XLP #5), **ELAN** (XLV #4): Dec 8 single-source catalysts, never confirmed; last window day. Slot-blocked.
+  - **COO** (XLV #4): Citi Buy Dec 9 still single-source. Slot-blocked + 3rd-HC concentration.
+  - **CLX** (XLP #5): **Goldman Sell→Neutral Dec 10** (dailytradealert) after Barclays UW→EW Dec 9 — two de-rating removals, not a bullish catalyst. Slot-blocked.
+  - **EW**: window ended Dec 9; no new news. → drop.
+  - **CPB**: FQ1 Dec 9 print not indexed; Dec 9 close $21.83 **-4.25%** (bars) — negative reaction, no bullish catalyst. → drop.
+
+### Stall-Breaker
+Stall-breaker: **FIRED** (streak 6 ≥ 5). **Dropped: EW, CPB** (EW window closed/no new catalyst; CPB print faded -4.25%). No name at 5+ sessions without catalyst. **Added: VMRK, VSNT, AA** — top-2 sectors XLRE #1 / XLC #2 + 3rd-sector leg XLB #3. Screen: dailytradealert "Analyst Upgrades and Downgrades for Thursday, 12/10"; REIT/comm-services upgrade searches (empty → used daily list). Prices cross-checked via `alpaca.sh bars` (quotes stale).
+- **VMRK** Vivmark Residential (XLRE #1): Deutsche Bank Hold→Buy **Dec 10** (single source; 2nd search found Mizuho Sep 8 only). Dec 9 close $65.51. ADV ~237k (IEX).
+- **VSNT** Versant Media (XLC #2): StoneX initiated Buy **Dec 10** (single source; 2nd search found Citi Sep 24 only). Dec 9 close $35.79. ADV ~112k.
+- **AA** Alcoa (XLB #3): Morgan Stanley EW→OW **Dec 10** (dailytradealert dated; TipRanks/Fly page found, undated). Dec 9 close $36.50. ADV ~239k. FCX (MS EW→OW same note) = alternate. **Metals/mining theme with RIO 18.64% → 25% theme cap leaves ~$6,190 (6.36%).**
+
+### Lessons Check
+- L-055 (missed-run tally / midday reconcile) — EOD/midday directive; pre-market confirmed all 4 Dec 9 commits. Complied.
+- L-054 (sector rank per candidate) — ranks logged: VMRK #1, VSNT #2, AA #3, ELAN/COO #4, TSN/CLX #5, SUNB #7. If TGT slot opens and 2+ clear: VMRK first. Complied.
+- L-053 (size 12-15% while <75%) — gap: 80% × $97,374.83 = $77,899.86 − $64,537.02 = **$13,362.84 (~13.7%)**; no slot unless TGT exits (then gap + TGT proceeds). Complied.
+- L-052 (top-sector name in Bear/High-Vol/VIX≥25) — inactive (HMM Bull 97.5%, VIX ~20.7). Logged anyway: top sector XLRE +0.91% → VMRK. Complied.
+- L-051 ([throttle] tag) — no throttle skips. Complied.
+- L-050 (no day-1 fade drop in 2-session window) — SUNB (b) pass, kept; TSN/ELAN kept through last window day; CPB dropped = earnings fade with no bullish catalyst ever logged (not a catalyst-window name). Complied.
+- Gate (Bear/High-Vol/VIX≥25 throttle + 1-per-theme) — not triggered.
+- Deployment <75% rule → fully-specified ideas: VMRK / AA (conditional on TGT slot); per-name: SUNB/TSN/ELAN/COO/CLX/VSNT slot-blocked (+ single-source / non-bullish where noted).
+
+### Yesterday's Skip Check
+Yesterday's skip check (Dec 9 bars close vs Ref; IEX quotes stale → bars used; SPY Dec 8→Dec 9 +0.01%): SUNB +3.96%, ELAN +2.18%, COO +1.99%, CLX +1.31%, EW -1.45%, TSN -2.14%, CPB -4.25% — skips look right so far (SUNB the one miss, slot-blocked anyway).
+
+### Watchlist Changes
+- KEEP: **SUNB, TSN, ELAN** (last 2-session window day), **COO**, **CLX**.
+- DROP: **EW, CPB**.
+- ADD: **VMRK, VSNT, AA** (scoreboard rows added).
+
+### Trade Ideas
+Week 23: 0/3 used. 6/6 — new names need a slot.
+1. **TGT — thesis-break review at open (held).** Goldman Sell PT $138 Dec 10 (multi-source) = 2nd Sell in 8 days; Staples #2→#5. Pre-mkt ~$164.95 vs GTC stop $162.774 (1.3%). Market-open: if GTC stop fills → verify via `orders`/`positions`, log fill vs stop slippage. If not filled and TGT trades < $171.81 prior close after first 15-30 min → treat as thesis break: cancel 7d9b79c5, market-sell 55, verify, log. Frees 1 slot. Staples sector: 1st failed trade if exited at loss.
+2. **VMRK (only if slot opens)** — catalyst: DB Hold→Buy Dec 10 (today-dated). XLRE #1. Entry ≤$69 (skip if ≥$75.34 = +15% vs Dec 9 base $65.51), size 12-13% (~$12,300 → ~178 sh @ $69), stop 10% trail GTC, -7% cut, target +15% (~$79). Real Estate post-fill ~12.6%, sector count 1, theme count 1.
+3. **AA (alt, only if slot opens)** — catalyst: MS EW→OW Dec 10. XLB #3. Entry ≤$38.50 (skip if ≥$41.98 = +15% vs $36.50), **size capped 6.3% (~$6,150 → ~160 sh)** by 25% metals theme cap w/ RIO; stop 10% trail GTC, -7% cut, target +15% (~$44). Materials post-fill 2 names / ~25%.
+- Also: **SUNB** still two-source + (b) pass (entry ≤$90, skip ≥$92.68) but XLI #7 → ranks behind VMRK/AA per L-054.
+
+### Risk Factors
+- **Research degraded: Perplexity 401 (5th session)** — WebSearch only; oil not found; VIX single-source.
+- **TGT stop at risk (1.3% cushion) on Goldman Sell** — likely loss exit at open (~-3.5% from entry).
+- CPI 8:30 ET after Fed hike + hawkish dots; pre-mkt SPY -0.6%, QQQ -0.8%.
+- HUM investor update 8:00 ET (6.2% to stop).
+- Sector leadership rotating away from HC/Staples (DGX/HUM/TGT = 28.6% of equity).
+- Under-deployment 66.28% persists.
+
+### Decision
+**HOLD pre-market on new entries.** Urgent: TGT thesis-break/stop review at market-open; if slot opens, VMRK (L-054 #1) then AA hard-check. ClickUp sent (TGT urgent).
